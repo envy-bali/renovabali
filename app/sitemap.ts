@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { KEYWORD_PAGES } from "@/lib/keywords";
 
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://renovabali.vercel.app";
+const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.renovabali.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [

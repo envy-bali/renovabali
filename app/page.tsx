@@ -63,8 +63,34 @@ const FEATURED_PROJECTS = [
 ];
 
 export default function HomePage() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    name: "RenovaBali",
+    url: "https://www.renovabali.com",
+    image: "https://www.renovabali.com/images/hero-demolition.webp",
+    description:
+      "Kontraktor jasa bongkar bangunan, pembongkaran terkendali, dan renovasi total vila, hotel, serta bangunan komersial di Bali.",
+    areaServed: {
+      "@type": "AdministrativeArea",
+      name: "Bali, Indonesia",
+    },
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "Jl. Sunset Road",
+      addressLocality: "Badung",
+      addressRegion: "Bali",
+      addressCountry: "ID",
+    },
+    email: "projects@renovabali.id",
+  };
+
   return (
     <div className="min-h-screen flex flex-col bg-[#FAF9F6] text-[#14171A]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <Navbar />
 
       <main className="flex-1">

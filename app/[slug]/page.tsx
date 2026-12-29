@@ -26,6 +26,15 @@ export async function generateMetadata({
   return {
     title: page.metaTitle,
     description: page.metaDescription,
+    alternates: {
+      canonical: `/${page.slug}`,
+    },
+    openGraph: {
+      title: page.metaTitle,
+      description: page.metaDescription,
+      url: `https://www.renovabali.com/${page.slug}`,
+      type: "article",
+    },
   };
 }
 
@@ -51,8 +60,51 @@ export default async function KeywordServicePage({
           ? "/images/hero-demolition.webp"
           : "/images/hero-villa.webp";
 
+  const serviceJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: page.keyword,
+    description: page.metaDescription,
+    provider: {
+      "@type": "HomeAndConstructionBusiness",
+      name: "RenovaBali",
+      url: "https://www.renovabali.com",
+    },
+    areaServed: {
+      "@type": "AdministrativeArea",
+      name: "Bali, Indonesia",
+    },
+    url: `https://www.renovabali.com/${page.slug}`,
+  };
+
+  const faqJsonLd =
+    page.faq && page.faq.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: page.faq.map((item) => ({
+            "@type": "Question",
+            name: item.q,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: item.a,
+            },
+          })),
+        }
+      : null;
+
   return (
     <div className="min-h-screen flex flex-col bg-white text-[#14171A]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
+      />
+      {faqJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
+      )}
       <Navbar />
 
       <main className="flex-1">

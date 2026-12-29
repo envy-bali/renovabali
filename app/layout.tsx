@@ -15,12 +15,40 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.renovabali.com"),
   title: {
-    default: "RenovaBali — Demolition & Transformation Specialist in Bali",
+    default: "RenovaBali — Jasa Bongkar & Renovasi Villa, Hotel di Bali",
     template: "%s | RenovaBali",
   },
   description:
-    "Licensed villa, hotel, and commercial building demolition and complete renovation contractor in Bali. From controlled demolition to precision transformation.",
+    "Kontraktor jasa bongkar bangunan, pembongkaran terkendali, dan renovasi total vila, hotel, serta bangunan komersial di Bali.",
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    locale: "id_ID",
+    url: "https://www.renovabali.com",
+    siteName: "RenovaBali",
+    title: "RenovaBali — Jasa Bongkar & Renovasi Villa, Hotel di Bali",
+    description:
+      "Kontraktor jasa bongkar bangunan, pembongkaran terkendali, dan renovasi total vila, hotel, serta bangunan komersial di Bali.",
+    images: [
+      {
+        url: "/images/hero-demolition.webp",
+        width: 1344,
+        height: 756,
+        alt: "RenovaBali — Jasa Bongkar dan Renovasi Bangunan di Bali",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "RenovaBali — Jasa Bongkar & Renovasi Villa, Hotel di Bali",
+    description:
+      "Kontraktor jasa bongkar bangunan dan renovasi total vila, hotel, serta bangunan komersial di Bali.",
+    images: ["/images/hero-demolition.webp"],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
