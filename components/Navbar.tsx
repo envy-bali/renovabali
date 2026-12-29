@@ -1,0 +1,232 @@
+"use client";
+
+import { useState } from "react";
+import Link from "next/link";
+
+const NAV_DROPDOWN = [
+  {
+    heading: "Jasa Bongkar",
+    items: [
+      { label: "Bangunan", href: "/jasa-bongkar-bangunan-bali" },
+      { label: "Villa", href: "/bongkar-villa-bali" },
+      { label: "Hotel", href: "/bongkar-hotel-bali" },
+      { label: "Umum", href: "/jasa-demolition-bali" },
+    ],
+  },
+  {
+    heading: "Deconstruction",
+    items: [
+      { label: "Villa", href: "/villa-demolition-bali" },
+      { label: "Hotel", href: "/hotel-demolition-bali" },
+      { label: "Structural", href: "/structural-demolition-bali" },
+      { label: "Commercial", href: "/commercial-building-demolition-bali" },
+    ],
+  },
+  {
+    heading: "Renovasi",
+    items: [
+      { label: "Villa", href: "/villa-renovation-bali" },
+      { label: "Villa Total", href: "/villa-complete-renovation-bali" },
+      { label: "Hotel", href: "/hotel-renovation-bali" },
+      { label: "Refurbishment", href: "/hotel-refurbishment-bali" },
+    ],
+  },
+];
+
+export function Navbar() {
+  const [mobileOpen, setMobileOpen] = useState(false);
+
+  return (
+    <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-neutral-200/70">
+      <div className="w-full px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+        <Link
+          href="/"
+          onClick={() => setMobileOpen(false)}
+          className="flex items-center gap-2.5 shrink-0"
+        >
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#14171A"
+            strokeWidth="1.75"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M3 10.5L12 3l9 7.5" />
+            <path d="M5 9.5V20h14V9.5" />
+          </svg>
+          <span className="text-base font-semibold tracking-tight text-[#14171A]">
+            RenovaBali
+          </span>
+        </Link>
+
+        {/* Desktop Nav */}
+        <nav
+          aria-label="Primary"
+          className="hidden md:flex items-center gap-7 text-sm font-medium text-neutral-600"
+        >
+          <Link href="/" className="hover:text-[#14171A] transition-colors">
+            Beranda
+          </Link>
+          <Link href="/#about" className="hover:text-[#14171A] transition-colors">
+            Tentang
+          </Link>
+          <Link href="/#projects" className="hover:text-[#14171A] transition-colors">
+            Proyek
+          </Link>
+
+          {/* Layanan Dropdown */}
+          <div className="relative group">
+            <button
+              type="button"
+              className="inline-flex items-center gap-1.5 py-2 hover:text-[#14171A] transition-colors cursor-pointer"
+            >
+              <span>Layanan</span>
+              <svg
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                aria-hidden="true"
+                className="transition-transform group-hover:rotate-180"
+              >
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </button>
+
+            <div className="hidden group-hover:block group-focus-within:block absolute left-1/2 -translate-x-1/2 top-full pt-2 w-[460px]">
+              <div className="bg-white border border-neutral-200 rounded-lg shadow-lg p-6 grid grid-cols-3 gap-6">
+                {NAV_DROPDOWN.map((col) => (
+                  <div key={col.heading}>
+                    <p className="text-[10px] font-bold tracking-[0.16em] uppercase text-neutral-400 mb-3">
+                      {col.heading}
+                    </p>
+                    <ul className="space-y-2">
+                      {col.items.map((item) => (
+                        <li key={item.href}>
+                          <Link
+                            href={item.href}
+                            className="block text-xs font-medium text-neutral-700 hover:text-[#B87333] transition-colors"
+                          >
+                            {item.label}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          <Link href="/#videos" className="hover:text-[#14171A] transition-colors">
+            Video
+          </Link>
+          <Link href="/#contact" className="hover:text-[#14171A] transition-colors">
+            Kontak
+          </Link>
+        </nav>
+
+        <div className="flex items-center gap-3 shrink-0">
+          <Link
+            href="/#contact"
+            className="inline-flex items-center justify-center bg-[#14171A] text-white text-xs sm:text-sm font-medium px-4 sm:px-5 py-2.5 rounded-md hover:bg-[#B87333] transition-colors"
+          >
+            Konsultasi
+          </Link>
+
+          {/* Mobile Hamburger Button */}
+          <button
+            type="button"
+            onClick={() => setMobileOpen((prev) => !prev)}
+            aria-label={mobileOpen ? "Tutup menu" : "Buka menu"}
+            aria-expanded={mobileOpen}
+            className="md:hidden inline-flex items-center justify-center w-10 h-10 border border-neutral-200 rounded-md text-[#14171A] hover:bg-neutral-100 transition-colors"
+          >
+            {mobileOpen ? (
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.75"
+                strokeLinecap="round"
+                aria-hidden="true"
+              >
+                <line x1="18" y1="6" x2="6" y2="18" />
+                <line x1="6" y1="6" x2="18" y2="18" />
+              </svg>
+            ) : (
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.75"
+                strokeLinecap="round"
+                aria-hidden="true"
+              >
+                <line x1="3" y1="6" x2="21" y2="6" />
+                <line x1="3" y1="12" x2="21" y2="12" />
+                <line x1="3" y1="18" x2="21" y2="18" />
+              </svg>
+            )}
+          </button>
+        </div>
+      </div>
+
+      {/* Mobile Drawer */}
+      {mobileOpen && (
+        <div className="md:hidden border-t border-neutral-200 bg-white px-5 py-6 space-y-6 max-h-[80vh] overflow-y-auto">
+          <div className="flex flex-col space-y-3 text-sm font-medium text-[#14171A]">
+            <Link href="/" onClick={() => setMobileOpen(false)}>
+              Beranda
+            </Link>
+            <Link href="/#about" onClick={() => setMobileOpen(false)}>
+              Tentang
+            </Link>
+            <Link href="/#projects" onClick={() => setMobileOpen(false)}>
+              Proyek
+            </Link>
+            <Link href="/#videos" onClick={() => setMobileOpen(false)}>
+              Video
+            </Link>
+            <Link href="/#contact" onClick={() => setMobileOpen(false)}>
+              Kontak
+            </Link>
+          </div>
+
+          <div className="pt-4 border-t border-neutral-200 grid grid-cols-2 gap-6">
+            {NAV_DROPDOWN.map((col) => (
+              <div key={col.heading}>
+                <p className="text-[10px] font-bold tracking-[0.16em] uppercase text-neutral-400 mb-2.5">
+                  {col.heading}
+                </p>
+                <ul className="space-y-2">
+                  {col.items.map((item) => (
+                    <li key={item.href}>
+                      <Link
+                        href={item.href}
+                        onClick={() => setMobileOpen(false)}
+                        className="block text-xs font-medium text-neutral-700 hover:text-[#B87333]"
+                      >
+                        {item.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+    </header>
+  );
+}
