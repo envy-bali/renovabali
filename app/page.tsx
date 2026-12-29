@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { WhatsAppForm } from "@/components/WhatsAppForm";
+import { VideoGrid } from "@/components/VideoGrid";
 
 const STATS = [
   {
@@ -38,7 +39,8 @@ const FEATURED_PROJECTS = [
     location: "Canggu, Badung",
     scope: "4 Kamar Tidur • 340 m²",
     href: "/bongkar-villa-bali",
-    imgPos: "object-right",
+    img: "/images/proyek-bongkar-renovasi-villa-canggu.webp",
+    alt: "Proyek pembongkaran dan renovasi total villa di Canggu, Badung",
   },
   {
     num: "02",
@@ -46,7 +48,8 @@ const FEATURED_PROJECTS = [
     location: "Nusa Dua, Bali",
     scope: "24 Unit Kamar • 1.180 m²",
     href: "/hotel-refurbishment-bali",
-    imgPos: "object-center",
+    img: "/images/proyek-refurbishment-hotel-nusa-dua.webp",
+    alt: "Pekerjaan refurbishment dan pembaruan sayap hotel di Nusa Dua, Bali",
   },
   {
     num: "03",
@@ -54,7 +57,8 @@ const FEATURED_PROJECTS = [
     location: "Sunset Road, Kuta",
     scope: "3 Lantai Beton • 650 m²",
     href: "/commercial-building-demolition-bali",
-    imgPos: "object-left",
+    img: "/images/proyek-pembersihan-gedung-komersial-kuta.webp",
+    alt: "Pembersihan dan pembongkaran struktur gedung komersial 3 lantai di Sunset Road, Kuta",
   },
 ];
 
@@ -66,13 +70,13 @@ export default function HomePage() {
       <main className="flex-1">
         {/* HERO SECTION (FULL-WIDE ARCHITECTURAL) */}
         <section className="w-full border-b border-neutral-200">
-          <div className="relative w-full overflow-hidden min-h-[500px] sm:min-h-[560px] flex items-center">
+          <div className="relative w-full overflow-hidden min-h-[580px] sm:min-h-[680px] lg:min-h-[720px] flex items-center">
             <Image
-              src="/images/hero-villa.jpg"
-              alt="Modern tropical Bali villa architecture"
+              src="/images/hero-demolition.webp"
+              alt="Proses pembongkaran bangunan dengan excavator dan pengaman proyek di Bali"
               fill
               priority
-              className="object-cover"
+              className="object-cover object-bottom"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#FAF9F6]/95 via-[#FAF9F6]/65 to-transparent" />
             <div className="relative z-10 w-full px-6 sm:px-12 lg:px-16 py-20">
@@ -114,10 +118,10 @@ export default function HomePage() {
             {/* Left full-bleed architectural photo */}
             <div className="lg:col-span-6 relative overflow-hidden min-h-[400px] lg:min-h-[500px]">
               <Image
-                src="/images/hero-villa.jpg"
-                alt="Arsitektur Villa Bali"
+                src="/images/pembongkaran-villa-bali.webp"
+                alt="Proses pembongkaran terkendali bangunan villa di Bali"
                 fill
-                className="object-cover object-right scale-105"
+                className="object-cover object-bottom"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent" />
               <div className="relative z-10 h-full p-7 flex flex-col justify-between">
@@ -209,10 +213,10 @@ export default function HomePage() {
             {/* Right full-bleed architectural photo */}
             <div className="lg:col-span-6 relative overflow-hidden min-h-[400px] lg:min-h-[500px]">
               <Image
-                src="/images/hero-villa.jpg"
-                alt="Standar Konstruksi dan Renovasi Bali"
+                src="/images/standar-k3-konstruksi-bali.webp"
+                alt="Penerapan standar keselamatan K3 dan pengawasan lapangan proyek konstruksi di Bali"
                 fill
-                className="object-cover object-left scale-105"
+                className="object-cover object-bottom"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent" />
               <div className="relative z-10 h-full p-7 flex flex-col justify-between">
@@ -295,10 +299,10 @@ export default function HomePage() {
               >
                 <div className="relative h-60 w-full overflow-hidden">
                   <Image
-                    src="/images/hero-villa.jpg"
-                    alt={proj.title}
+                    src={proj.img}
+                    alt={proj.alt}
                     fill
-                    className={`object-cover ${proj.imgPos} group-hover:scale-105 transition-transform duration-500`}
+                    className="object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <span className="absolute top-4 left-4 bg-white/95 text-[#14171A] text-[11px] font-mono font-semibold px-2.5 py-1 rounded-md">
                     {proj.num}
@@ -340,76 +344,7 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-5">
-            {[
-              {
-                title: "Bongkar Villa Akses Gang Sempit",
-                location: "Canggu, Badung",
-                duration: "00:45",
-                note: "Mini breaker & truk engkel tanpa mengganggu vila sekitar.",
-              },
-              {
-                title: "Strip-Out & Refurbishment Hotel",
-                location: "Nusa Dua, Bali",
-                duration: "01:15",
-                note: "Isolasi debu & akustik selama renovasi kamar bertahap.",
-              },
-              {
-                title: "Pembersihan Beton 3 Lantai",
-                location: "Sunset Road, Kuta",
-                duration: "00:55",
-                note: "Top-down demolition & pemilahan besi beton siap angkut.",
-              },
-              {
-                title: "Waterproofing & Renovasi Kolam",
-                location: "Ubud, Gianyar",
-                duration: "01:05",
-                note: "Perbaikan kebocoran struktur dan pemasangan batu alam.",
-              },
-            ].map((vid) => (
-              <div
-                key={vid.title}
-                className="group border border-neutral-200 rounded-lg overflow-hidden bg-[#FAF9F6]"
-              >
-                <div className="relative aspect-[9/16] w-full overflow-hidden bg-[#14171A]">
-                  <Image
-                    src="/images/hero-villa.jpg"
-                    alt={vid.title}
-                    fill
-                    className="object-cover opacity-80 group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute inset-0 bg-black/30 flex items-center justify-center">
-                    <span className="w-12 h-12 rounded-full bg-white/95 text-[#14171A] flex items-center justify-center shadow-md group-hover:bg-[#D98A2B] group-hover:text-white transition-colors">
-                      <svg
-                        width="16"
-                        height="16"
-                        viewBox="0 0 24 24"
-                        fill="currentColor"
-                        aria-hidden="true"
-                        className="ml-0.5"
-                      >
-                        <polygon points="5 3 19 12 5 21 5 3" />
-                      </svg>
-                    </span>
-                  </div>
-                  <span className="absolute bottom-3 right-3 bg-black/75 text-white text-[10px] font-mono px-2 py-0.5 rounded">
-                    {vid.duration}
-                  </span>
-                </div>
-                <div className="p-6">
-                  <p className="text-[10px] font-semibold tracking-[0.14em] uppercase text-[#B87333]">
-                    {vid.location}
-                  </p>
-                  <h3 className="mt-1.5 font-serif text-lg text-[#14171A]">
-                    {vid.title}
-                  </h3>
-                  <p className="mt-2 text-xs text-neutral-600 leading-relaxed">
-                    {vid.note}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
+          <VideoGrid />
         </section>
 
         {/* 4 CORE SERVICE PILLARS (FULL-WIDE) */}

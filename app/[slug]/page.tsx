@@ -42,6 +42,14 @@ export default async function KeywordServicePage({
   }
 
   const related = getRelatedPages(page.relatedSlugs);
+  const heroImage =
+    page.category === "demolition"
+      ? "/images/hero-demolition.webp"
+      : page.category === "hotel-renovation"
+        ? "/images/hero-hotel.webp"
+        : page.slug.includes("demolition")
+          ? "/images/hero-demolition.webp"
+          : "/images/hero-villa.webp";
 
   return (
     <div className="min-h-screen flex flex-col bg-white text-[#14171A]">
@@ -50,13 +58,13 @@ export default async function KeywordServicePage({
       <main className="flex-1">
         {/* HERO FULL-WIDE */}
         <section className="w-full">
-          <div className="relative w-full overflow-hidden min-h-[400px] sm:min-h-[440px] flex items-center">
+          <div className="relative w-full overflow-hidden min-h-[580px] sm:min-h-[680px] lg:min-h-[720px] flex items-center pt-20">
             <Image
-              src="/images/hero-villa.jpg"
+              src={heroImage}
               alt={page.keyword}
               fill
               priority
-              className="object-cover"
+              className="object-cover object-bottom"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-white/85 via-white/50 to-transparent" />
             <div className="relative z-10 w-full max-w-6xl mx-auto px-5 sm:px-8 py-12">
