@@ -31,6 +31,18 @@ export interface KeywordPageData {
     label: string;
     value: string;
   }[];
+  deepSections?: {
+    title: string;
+    body: string;
+  }[];
+  costFactors?: {
+    title: string;
+    description: string;
+  }[];
+  faq?: {
+    q: string;
+    a: string;
+  }[];
   relatedSlugs: string[];
 }
 
@@ -105,6 +117,60 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
       { label: "Akses Alat", value: "Mini Excavator 3–5 Ton hingga Excavator 20 Ton" },
       { label: "Standar K3", value: "APD Lengkap, Perimeter Hoarding & Safety Officer" },
       { label: "Opsi Lanjutan", value: "Integrasi langsung ke tahap renovasi atau bangun baru" },
+    ],
+    deepSections: [
+      {
+        title: "Pembongkaran Manual vs. Alat Berat",
+        body: "Pemilihan metode bergantung pada lebar akses jalan dan kepadatan bangunan sekitar. Untuk gang sempit (2,5–3 meter) di kawasan Canggu atau Seminyak, kami menggunakan tim manual dengan jackhammer/breaker listrik dan truk engkel. Untuk lahan terbuka atau jalan utama, mini excavator hingga excavator 20 ton mempercepat pekerjaan secara signifikan.",
+      },
+      {
+        title: "Penanganan Limbah Konstruksi & Salvage",
+        body: "Material yang masih bernilai—seperti kayu ulin, jati, atap sirap, kusen, dan besi tulangan—dipisahkan terlebih dahulu pada tahap soft strip-out. Sisa puing beton dan batu diangkut menggunakan armada dump truck ke lokasi pembuangan resmi, bukan dibuang sembarangan.",
+      },
+      {
+        title: "Koordinasi Lingkungan & Perizinan",
+        body: "Sebelum alat masuk, kami membantu koordinasi dengan Banjar setempat mengenai jam kerja, jalur keluar-masuk truk, dan perlindungan dinding tetangga. Pemutusan utilitas PLN dan PDAM dipastikan tuntas sebelum pembobokan struktur dimulai.",
+      },
+    ],
+    costFactors: [
+      {
+        title: "Luas & Jumlah Lantai",
+        description:
+          "Volume beton bertulang, ketebalan pelat lantai, dan ada tidaknya basement atau kolam renang.",
+      },
+      {
+        title: "Lebar Akses Jalan",
+        description:
+          "Akses gang sempit membutuhkan tenaga manual dan truk kecil dengan ritase angkut lebih banyak.",
+      },
+      {
+        title: "Jarak Pembuangan Puing",
+        description:
+          "Biaya transportasi dump truck bergantung pada jarak lokasi proyek ke area pembuangan resmi.",
+      },
+      {
+        title: "Nilai Material Salvage",
+        description:
+          "Kayu, baja, atau perangkat MEP yang masih layak pakai dapat diperhitungkan dalam penawaran.",
+      },
+    ],
+    faq: [
+      {
+        q: "Bagaimana cara menghitung estimasi biaya jasa bongkar bangunan di Bali?",
+        a: "Biaya dihitung setelah survei lokasi berdasarkan volume struktur (m²), jenis konstruksi (beton bertulang vs. kayu/baja), lebar akses jalan untuk truk puing, serta apakah pembongkaran dilakukan hingga rata tanah atau termasuk pembobokan pondasi lama.",
+      },
+      {
+        q: "Apakah biaya sudah termasuk pembersihan dan pengangkutan puing?",
+        a: "Ya, pada skema borongan bersih, seluruh biaya sudah mencakup tenaga kerja, alat, penyiraman debu, pengangkutan puing keluar lokasi, hingga lahan rata siap ukur.",
+      },
+      {
+        q: "Bagaimana melindungi bangunan tetangga yang menempel?",
+        a: "Kami memasang jaring pengaman (safety net), pagar seng/hoarding, serta melakukan pemotongan manual pada bagian dinding yang berbatasan langsung agar getaran tidak merambat ke properti sebelah.",
+      },
+      {
+        q: "Berapa lama waktu pembongkaran bangunan?",
+        a: "Rata-rata rumah atau vila 1–2 lantai memakan waktu 7–21 hari kerja tergantung luas dan akses jalan. Bangunan komersial bertingkat disesuaikan dengan jadwal pada Method Statement.",
+      },
     ],
     relatedSlugs: [
       "jasa-demolition-bali",

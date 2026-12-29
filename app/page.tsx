@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { WhatsAppForm } from "@/components/WhatsAppForm";
 
 const STATS = [
   {
@@ -482,6 +483,38 @@ export default function HomePage() {
           </div>
         </section>
 
+        {/* TRUST & GARANSI STRIP */}
+        <section className="w-full px-6 sm:px-12 lg:px-16 py-12 bg-white border-t border-neutral-200">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {[
+              {
+                title: "Kontrak & RAB Tertulis",
+                desc: "Rincian biaya per item pekerjaan dengan termin pembayaran berbasis progres nyata di lapangan.",
+              },
+              {
+                title: "Kepatuhan K3 & Banjar",
+                desc: "Setiap proyek dilengkapi pengaman perimeter, pengendalian debu, serta koordinasi resmi dengan lingkungan.",
+              },
+              {
+                title: "Garansi Pemeliharaan",
+                desc: "Masa retensi dan garansi kebocoran waterproofing serta pekerjaan struktur pasca serah terima.",
+              },
+            ].map((item) => (
+              <div
+                key={item.title}
+                className="border-l-2 border-[#B87333] pl-5 py-1"
+              >
+                <h3 className="font-serif text-lg text-[#14171A]">
+                  {item.title}
+                </h3>
+                <p className="mt-1.5 text-xs text-neutral-600 leading-relaxed">
+                  {item.desc}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+
         {/* CTA BANNER (FULL-BLEED EDGE-TO-EDGE) */}
         <section id="contact" className="relative w-full bg-[#14171A] text-white overflow-hidden">
           <svg
@@ -509,7 +542,7 @@ export default function HomePage() {
             </defs>
             <rect width="100%" height="100%" fill="url(#cta-diagonal-hatch)" />
           </svg>
-          <div className="relative z-10 w-full px-6 sm:px-12 lg:px-16 py-14 sm:py-16 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+          <div className="relative z-10 w-full px-6 sm:px-12 lg:px-16 py-14 sm:py-16 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-10">
             <div>
               <p className="text-[11px] font-semibold tracking-[0.2em] uppercase text-[#D98A2B] mb-2">
                 SURVEI &amp; ESTIMASI
@@ -522,13 +555,7 @@ export default function HomePage() {
                 proyek bongkar atau renovasi properti Anda.
               </p>
             </div>
-            <a
-              href="mailto:projects@renovabali.id?subject=Konsultasi%20Proyek%20Bali"
-              className="inline-flex items-center gap-3 bg-[#D98A2B] text-[#14171A] text-xs font-bold tracking-[0.14em] uppercase px-7 py-4 rounded-md hover:bg-[#E8A84C] transition-colors shrink-0"
-            >
-              <span>Hubungi Kami</span>
-              <span aria-hidden="true">→</span>
-            </a>
+            <WhatsAppForm />
           </div>
         </section>
       </main>

@@ -185,6 +185,79 @@ export default async function KeywordServicePage({
           </div>
         </section>
 
+        {/* DEEP TECHNICAL SECTIONS (WHEN AVAILABLE) */}
+        {page.deepSections && page.deepSections.length > 0 && (
+          <section className="w-full px-4 sm:px-6 py-10 border-t border-neutral-200">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {page.deepSections.map((sec) => (
+                <div
+                  key={sec.title}
+                  className="bg-[#FAF9F6] border border-neutral-200 rounded-lg p-6"
+                >
+                  <h2 className="font-serif text-xl text-[#14171A]">
+                    {sec.title}
+                  </h2>
+                  <p className="mt-3 text-xs sm:text-sm text-neutral-600 leading-relaxed">
+                    {sec.body}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {/* COST FACTORS (WHEN AVAILABLE) */}
+        {page.costFactors && page.costFactors.length > 0 && (
+          <section className="w-full px-4 sm:px-6 py-10 border-t border-neutral-200">
+            <h2 className="font-serif text-2xl sm:text-3xl tracking-tight text-[#14171A] mb-6">
+              {page.lang === "id"
+                ? "Faktor Penentu Biaya"
+                : "Key Cost Factors"}
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {page.costFactors.map((factor) => (
+                <div
+                  key={factor.title}
+                  className="border-l-2 border-[#B87333] pl-4 py-1"
+                >
+                  <h3 className="text-sm font-semibold text-[#14171A]">
+                    {factor.title}
+                  </h3>
+                  <p className="mt-1.5 text-xs text-neutral-600 leading-relaxed">
+                    {factor.description}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {/* FAQ (WHEN AVAILABLE) */}
+        {page.faq && page.faq.length > 0 && (
+          <section className="w-full px-4 sm:px-6 py-10 border-t border-neutral-200">
+            <h2 className="font-serif text-2xl sm:text-3xl tracking-tight text-[#14171A] mb-6">
+              {page.lang === "id"
+                ? "Pertanyaan yang Sering Diajukan"
+                : "Frequently Asked Questions"}
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+              {page.faq.map((item) => (
+                <div
+                  key={item.q}
+                  className="bg-[#F4F4F5] rounded-lg p-6"
+                >
+                  <h3 className="text-sm font-semibold text-[#14171A]">
+                    {item.q}
+                  </h3>
+                  <p className="mt-2 text-xs sm:text-sm text-neutral-600 leading-relaxed">
+                    {item.a}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
         {/* RELATED KEYWORD PAGES */}
         <section className="w-full px-4 sm:px-6 py-10">
           <h2 className="text-sm font-semibold uppercase tracking-wider text-neutral-500 mb-4">
