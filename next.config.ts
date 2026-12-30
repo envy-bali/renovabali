@@ -19,6 +19,16 @@ const nextConfig: NextConfig = {
         destination: "/#keywords",
         permanent: true,
       },
+      {
+        source: "/building-demolition-services-bali",
+        destination: "/jasa-bongkar-bangunan-bali",
+        permanent: true,
+      },
+      {
+        source: "/hotel-demolition-contractor-bali",
+        destination: "/hotel-demolition-bali",
+        permanent: true,
+      },
     ];
   },
   turbopack: {

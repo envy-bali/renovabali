@@ -500,7 +500,7 @@ export default async function KeywordServicePage({
                   : "Book an on-site inspection in Bali to receive a Method Statement and itemized BOQ."}
               </p>
             </div>
-            <WhatsAppForm />
+            <WhatsAppForm lang={page.lang} />
           </div>
         </section>
       </main>

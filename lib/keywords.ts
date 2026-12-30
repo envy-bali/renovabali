@@ -295,7 +295,7 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
     relatedSlugs: [
       "jasa-bongkar-bangunan-bali",
       "villa-demolition-bali",
-      "hotel-demolition-contractor-bali",
+      "hotel-demolition-bali",
       "commercial-building-demolition-bali",
     ],
   },
@@ -534,7 +534,6 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
     ],
     relatedSlugs: [
       "hotel-demolition-bali",
-      "hotel-demolition-contractor-bali",
       "hotel-renovation-bali",
       "hotel-refurbishment-bali",
     ],
@@ -653,7 +652,6 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
       },
     ],
     relatedSlugs: [
-      "hotel-demolition-contractor-bali",
       "bongkar-hotel-bali",
       "hotel-renovation-bali",
       "hotel-refurbishment-bali",
@@ -895,7 +893,6 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
     relatedSlugs: [
       "hotel-refurbishment-bali",
       "hotel-demolition-bali",
-      "hotel-demolition-contractor-bali",
       "commercial-building-renovation-bali",
     ],
   },
@@ -1093,7 +1090,6 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
     relatedSlugs: [
       "commercial-building-demolition-bali",
       "hotel-renovation-bali",
-      "building-demolition-services-bali",
       "structural-demolition-bali",
     ],
   },
@@ -1212,9 +1208,8 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
     ],
     relatedSlugs: [
       "jasa-demolition-bali",
-      "building-demolition-services-bali",
       "commercial-building-demolition-bali",
-      "hotel-demolition-contractor-bali",
+      "hotel-demolition-bali",
     ],
   },
   {
@@ -1771,7 +1766,6 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
     relatedSlugs: [
       "hotel-renovation-bali",
       "hotel-demolition-bali",
-      "hotel-demolition-contractor-bali",
       "bongkar-hotel-bali",
     ],
   },
@@ -1848,7 +1842,6 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
     ],
     relatedSlugs: [
       "commercial-building-renovation-bali",
-      "building-demolition-services-bali",
       "structural-demolition-bali",
       "jasa-bongkar-bangunan-bali",
     ],

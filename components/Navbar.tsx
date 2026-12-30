@@ -132,7 +132,13 @@ export function Navbar() {
                 {NAV_DROPDOWN.map((col) => (
                   <div key={col.heading}>
                     <p className="text-[10px] font-bold tracking-[0.16em] uppercase text-neutral-400 mb-3">
-                      {col.heading}
+                      {isEn
+                        ? col.heading === "Jasa Bongkar"
+                          ? "Site Clearing (ID)"
+                          : col.heading === "Renovasi"
+                            ? "Renovation"
+                            : "Deconstruction"
+                        : col.heading}
                     </p>
                     <ul className="space-y-2">
                       {col.items.map((item) => (
@@ -248,10 +254,10 @@ export function Navbar() {
               {isEn ? "Projects" : "Proyek"}
             </Link>
             <Link href="/#videos" onClick={() => setMobileOpen(false)}>
-              Video
+              {isEn ? "Videos" : "Video"}
             </Link>
             <Link href="/#contact" onClick={() => setMobileOpen(false)}>
-              Kontak
+              {isEn ? "Contact" : "Kontak"}
             </Link>
           </div>
 
