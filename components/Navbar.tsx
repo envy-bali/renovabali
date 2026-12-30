@@ -99,10 +99,10 @@ export function Navbar() {
           <Link href="/" className="hover:text-[#14171A] transition-colors">
             {isEn ? "Home" : "Beranda"}
           </Link>
-          <Link href="/#about" className="hover:text-[#14171A] transition-colors">
+          <Link href="/tentang" className="hover:text-[#14171A] transition-colors">
             {isEn ? "About" : "Tentang"}
           </Link>
-          <Link href="/#projects" className="hover:text-[#14171A] transition-colors">
+          <Link href="/proyek" className="hover:text-[#14171A] transition-colors">
             {isEn ? "Projects" : "Proyek"}
           </Link>
 
@@ -241,11 +241,11 @@ export function Navbar() {
             <Link href="/" onClick={() => setMobileOpen(false)}>
               Beranda
             </Link>
-            <Link href="/#about" onClick={() => setMobileOpen(false)}>
-              Tentang
+            <Link href="/tentang" onClick={() => setMobileOpen(false)}>
+              {isEn ? "About" : "Tentang"}
             </Link>
-            <Link href="/#projects" onClick={() => setMobileOpen(false)}>
-              Proyek
+            <Link href="/proyek" onClick={() => setMobileOpen(false)}>
+              {isEn ? "Projects" : "Proyek"}
             </Link>
             <Link href="/#videos" onClick={() => setMobileOpen(false)}>
               Video

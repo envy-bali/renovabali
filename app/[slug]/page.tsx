@@ -139,11 +139,34 @@ export default async function KeywordServicePage({
         }
       : null;
 
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: page.lang === "id" ? "Beranda" : "Home",
+        item: "https://www.renovabali.com",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: page.keyword,
+        item: `https://www.renovabali.com/${page.slug}`,
+      },
+    ],
+  };
+
   return (
     <div className="min-h-screen flex flex-col bg-[#FAF9F6] text-[#14171A]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       {faqJsonLd && (
         <script

@@ -11,6 +11,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 1,
     },
+    {
+      url: `${BASE_URL}/tentang`,
+      lastModified: new Date("2026-12-30"),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${BASE_URL}/proyek`,
+      lastModified: new Date("2026-12-30"),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
   ];
 
   const keywordRoutes: MetadataRoute.Sitemap = KEYWORD_PAGES.map((page) => ({
