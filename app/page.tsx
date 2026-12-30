@@ -77,12 +77,13 @@ export default function HomePage() {
     },
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Jl. Sunset Road",
-      addressLocality: "Badung",
+      streetAddress: "Jalan Glogor Carik Gg Tanjung No 58",
+      addressLocality: "Denpasar",
       addressRegion: "Bali",
       addressCountry: "ID",
     },
-    email: "projects@renovabali.id",
+    telephone: "+6281125448833",
+    email: "heru.mul75@gmail.com",
   };
 
   return (

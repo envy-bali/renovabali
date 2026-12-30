@@ -7,24 +7,28 @@ const VIDEOS = [
     title: "Bongkar Villa Akses Gang Sempit",
     location: "Canggu, Badung",
     src: "/images/video-bongkar-villa-canggu.mp4",
+    poster: "/images/proyek-bongkar-renovasi-villa-canggu.webp",
     note: "Mini breaker & truk engkel tanpa mengganggu vila sekitar.",
   },
   {
     title: "Strip-Out & Refurbishment Hotel",
     location: "Nusa Dua, Bali",
     src: "/images/video-refurbishment-hotel-nusa-dua.mp4",
+    poster: "/images/proyek-refurbishment-hotel-nusa-dua.webp",
     note: "Isolasi debu & akustik selama renovasi kamar bertahap.",
   },
   {
     title: "Pembersihan Beton 3 Lantai",
     location: "Sunset Road, Kuta",
     src: "/images/video-pembersihan-beton-kuta.mp4",
+    poster: "/images/proyek-pembersihan-gedung-komersial-kuta.webp",
     note: "Top-down demolition & pemilahan besi beton siap angkut.",
   },
   {
     title: "Waterproofing & Renovasi Kolam",
     location: "Ubud, Gianyar",
     src: "/images/video-waterproofing-kolam-ubud.mp4",
+    poster: "/images/jasa-renovasi-villa-bali.webp",
     note: "Perbaikan kebocoran struktur dan pemasangan batu alam.",
   },
 ];
@@ -53,6 +57,7 @@ export function VideoGrid() {
                 videoRefs.current[idx] = el;
               }}
               src={vid.src}
+              poster={vid.poster}
               controls
               playsInline
               preload="metadata"

@@ -130,9 +130,9 @@ export function Footer() {
               CONTACT
             </h3>
             <ul className="space-y-2.5 text-xs text-neutral-700">
-              <li>projects@renovabali.id</li>
-              <li>+62 361 000 0000</li>
-              <li>Jl. Sunset Road, Badung, Bali</li>
+              <li>heru.mul75@gmail.com</li>
+              <li>+62 811-2544-8833</li>
+              <li>Jalan Glogor Carik Gg Tanjung No 58, Denpasar, Bali, Indonesia</li>
             </ul>
           </div>
         </div>

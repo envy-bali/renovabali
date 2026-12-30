@@ -2,6 +2,21 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
+
+const EN_SLUGS = new Set([
+  "/hotel-demolition-bali",
+  "/villa-renovation-bali",
+  "/hotel-renovation-bali",
+  "/commercial-building-renovation-bali",
+  "/structural-demolition-bali",
+  "/villa-demolition-bali",
+  "/hotel-demolition-contractor-bali",
+  "/building-demolition-services-bali",
+  "/villa-complete-renovation-bali",
+  "/hotel-refurbishment-bali",
+  "/commercial-building-demolition-bali",
+]);
 
 const NAV_DROPDOWN = [
   {
@@ -35,9 +50,11 @@ const NAV_DROPDOWN = [
 
 export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const pathname = usePathname();
+  const isEn = EN_SLUGS.has(pathname);
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-transparent">
+    <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-neutral-200/70">
       <div className="w-full px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
         <Link
           href="/"
@@ -69,13 +86,13 @@ export function Navbar() {
           className="hidden md:flex items-center gap-7 text-sm font-medium text-neutral-600"
         >
           <Link href="/" className="hover:text-[#14171A] transition-colors">
-            Beranda
+            {isEn ? "Home" : "Beranda"}
           </Link>
           <Link href="/#about" className="hover:text-[#14171A] transition-colors">
-            Tentang
+            {isEn ? "About" : "Tentang"}
           </Link>
           <Link href="/#projects" className="hover:text-[#14171A] transition-colors">
-            Proyek
+            {isEn ? "Projects" : "Proyek"}
           </Link>
 
           {/* Layanan Dropdown */}
@@ -84,7 +101,7 @@ export function Navbar() {
               type="button"
               className="inline-flex items-center gap-1.5 py-2 hover:text-[#14171A] transition-colors cursor-pointer"
             >
-              <span>Layanan</span>
+              <span>{isEn ? "Services" : "Layanan"}</span>
               <svg
                 width="12"
                 height="12"
@@ -125,19 +142,43 @@ export function Navbar() {
           </div>
 
           <Link href="/#videos" className="hover:text-[#14171A] transition-colors">
-            Video
+            {isEn ? "Videos" : "Video"}
           </Link>
           <Link href="/#contact" className="hover:text-[#14171A] transition-colors">
-            Kontak
+            {isEn ? "Contact" : "Kontak"}
           </Link>
         </nav>
 
         <div className="flex items-center gap-3 shrink-0">
+          <div className="hidden sm:inline-flex items-center border border-neutral-200 rounded-md text-[11px] font-semibold overflow-hidden">
+            <Link
+              href="/jasa-bongkar-bangunan-bali"
+              className={`px-2.5 py-2 transition-colors ${
+                !isEn
+                  ? "bg-[#14171A] text-white"
+                  : "bg-white text-neutral-600 hover:text-[#14171A]"
+              }`}
+              title="Bahasa Indonesia"
+            >
+              ID
+            </Link>
+            <Link
+              href="/villa-demolition-bali"
+              className={`px-2.5 py-2 transition-colors ${
+                isEn
+                  ? "bg-[#14171A] text-white"
+                  : "bg-white text-neutral-600 hover:text-[#14171A]"
+              }`}
+              title="English"
+            >
+              EN
+            </Link>
+          </div>
           <Link
             href="/#contact"
             className="inline-flex items-center justify-center bg-[#14171A] text-white text-xs sm:text-sm font-medium px-4 sm:px-5 py-2.5 rounded-md hover:bg-[#B87333] transition-colors"
           >
-            Konsultasi
+            {isEn ? "Get Quote" : "Konsultasi"}
           </Link>
 
           {/* Mobile Hamburger Button */}
