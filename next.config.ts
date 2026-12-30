@@ -7,6 +7,20 @@ const nextConfig: NextConfig = {
   },
   cacheComponents: true,
   partialPrefetching: true,
+  async redirects() {
+    return [
+      {
+        source: "/services",
+        destination: "/#keywords",
+        permanent: true,
+      },
+      {
+        source: "/layanan",
+        destination: "/#keywords",
+        permanent: true,
+      },
+    ];
+  },
   turbopack: {
     rules: {
       "*.css": {

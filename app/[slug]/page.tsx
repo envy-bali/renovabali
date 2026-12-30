@@ -51,14 +51,32 @@ export default async function KeywordServicePage({
   }
 
   const related = getRelatedPages(page.relatedSlugs);
+  const slugHeroImages: Record<string, string> = {
+    "jasa-bongkar-bangunan-bali": "/images/jasa-bongkar-bangunan-bali.webp",
+    "jasa-demolition-bali": "/images/jasa-demolition-bali.webp",
+    "bongkar-villa-bali": "/images/bongkar-villa-bali.webp",
+    "bongkar-hotel-bali": "/images/bongkar-hotel-bali.webp",
+    "hotel-demolition-bali": "/images/hotel-demolition-bali.webp",
+    "hotel-renovation-bali": "/images/hotel-renovation-bali.webp",
+    "jasa-renovasi-villa-bali": "/images/jasa-renovasi-villa-bali.webp",
+    "commercial-building-renovation-bali": "/images/commercial-building-renovation-bali.webp",
+    "structural-demolition-bali": "/images/structural-demolition-bali.webp",
+    "villa-demolition-bali": "/images/villa-demolition-bali.webp",
+    "hotel-demolition-contractor-bali": "/images/hotel-demolition-contractor-bali.webp",
+    "building-demolition-services-bali": "/images/building-demolition-services-bali.webp",
+    "villa-complete-renovation-bali": "/images/villa-complete-renovation-bali.webp",
+    "hotel-refurbishment-bali": "/images/hotel-refurbishment-bali.webp",
+  };
+
   const heroImage =
-    page.category === "demolition"
+    slugHeroImages[page.slug] ??
+    (page.category === "demolition"
       ? "/images/hero-demolition.webp"
       : page.category === "hotel-renovation"
         ? "/images/hero-hotel.webp"
         : page.slug.includes("demolition")
           ? "/images/hero-demolition.webp"
-          : "/images/hero-villa.webp";
+          : "/images/hero-villa.webp");
 
   const serviceJsonLd = {
     "@context": "https://schema.org",
