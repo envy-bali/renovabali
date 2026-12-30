@@ -62,21 +62,31 @@ export function Navbar() {
           className="flex items-center gap-2.5 shrink-0"
         >
           <svg
-            width="24"
-            height="24"
-            viewBox="0 0 24 24"
+            width="28"
+            height="28"
+            viewBox="0 0 32 32"
             fill="none"
-            stroke="#14171A"
-            strokeWidth="1.75"
-            strokeLinecap="round"
-            strokeLinejoin="round"
+            xmlns="http://www.w3.org/2000/svg"
             aria-hidden="true"
           >
-            <path d="M3 10.5L12 3l9 7.5" />
-            <path d="M5 9.5V20h14V9.5" />
+            <rect width="32" height="32" rx="6" fill="#14171A" />
+            <path
+              d="M8 23V13L16 7L24 13V23"
+              stroke="#D98A2B"
+              strokeWidth="2.2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+            <path
+              d="M13 23V16H19V23"
+              stroke="#FFFFFF"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
           </svg>
-          <span className="text-base font-semibold tracking-tight text-[#14171A]">
-            RenovaBali
+          <span className="font-serif text-lg font-semibold tracking-tight text-[#14171A]">
+            Renova<span className="text-[#B87333]">Bali</span>
           </span>
         </Link>
 

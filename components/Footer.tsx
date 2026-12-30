@@ -9,29 +9,34 @@ export function Footer() {
             <Link href="/" className="inline-flex items-center gap-3">
               <svg
                 width="28"
-                height="32"
-                viewBox="0 0 30 34"
+                height="28"
+                viewBox="0 0 32 32"
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 aria-hidden="true"
               >
+                <rect width="32" height="32" rx="6" fill="#14171A" />
                 <path
-                  d="M15 2L27 9.5V24.5L15 32L3 24.5V9.5L15 2Z"
+                  d="M8 23V13L16 7L24 13V23"
                   stroke="#D98A2B"
-                  strokeWidth="1.75"
+                  strokeWidth="2.2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
                 />
                 <path
-                  d="M15 8L21 12V22L15 26L9 22V12L15 8Z"
-                  stroke="#D98A2B"
-                  strokeWidth="1.25"
+                  d="M13 23V16H19V23"
+                  stroke="#FFFFFF"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
                 />
               </svg>
               <div className="leading-none">
-                <span className="block text-[13px] font-bold tracking-[0.14em]">
-                  RENOVA BALI
+                <span className="block font-serif text-base font-semibold tracking-tight text-[#14171A]">
+                  Renova<span className="text-[#B87333]">Bali</span>
                 </span>
                 <span className="block text-[8px] font-medium tracking-[0.2em] text-neutral-500 mt-1">
-                  DEMOLITION &amp; TRANSFORMATION
+                  JASA BONGKAR &amp; RENOVASI
                 </span>
               </div>
             </Link>
