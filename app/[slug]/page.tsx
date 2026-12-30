@@ -17,6 +17,17 @@ export function generateStaticParams() {
   return KEYWORD_PAGES.map((page) => ({ slug: page.slug }));
 }
 
+const HREFLANG_PAIRS: Record<string, { id?: string; en?: string }> = {
+  "jasa-bongkar-bangunan-bali": { id: "/jasa-bongkar-bangunan-bali", en: "/building-demolition-services-bali" },
+  "building-demolition-services-bali": { id: "/jasa-bongkar-bangunan-bali", en: "/building-demolition-services-bali" },
+  "bongkar-villa-bali": { id: "/bongkar-villa-bali", en: "/villa-demolition-bali" },
+  "villa-demolition-bali": { id: "/bongkar-villa-bali", en: "/villa-demolition-bali" },
+  "bongkar-hotel-bali": { id: "/bongkar-hotel-bali", en: "/hotel-demolition-bali" },
+  "hotel-demolition-bali": { id: "/bongkar-hotel-bali", en: "/hotel-demolition-bali" },
+  "jasa-renovasi-villa-bali": { id: "/jasa-renovasi-villa-bali", en: "/villa-renovation-bali" },
+  "villa-renovation-bali": { id: "/jasa-renovasi-villa-bali", en: "/villa-renovation-bali" },
+};
+
 export async function generateMetadata({
   params,
 }: {
@@ -26,11 +37,14 @@ export async function generateMetadata({
   const page = getKeywordPage(slug);
   if (!page) return {};
 
+  const pair = HREFLANG_PAIRS[page.slug];
+
   return {
     title: page.metaTitle,
     description: page.metaDescription,
     alternates: {
       canonical: `/${page.slug}`,
+      ...(pair ? { languages: pair } : {}),
     },
     openGraph: {
       title: page.metaTitle,
@@ -145,7 +159,11 @@ export default async function KeywordServicePage({
           <div className="relative w-full overflow-hidden min-h-[580px] sm:min-h-[680px] lg:min-h-[720px] flex items-center pt-20">
             <Image
               src={heroImage}
-              alt={page.keyword}
+              alt={
+                page.lang === "id"
+                  ? `Dokumentasi proyek lapangan ${page.keyword} oleh tim RenovaBali`
+                  : `On-site project documentation for ${page.keyword} by RenovaBali`
+              }
               fill
               priority
               className="object-cover object-bottom"
@@ -158,7 +176,19 @@ export default async function KeywordServicePage({
                 </Link>
                 <span aria-hidden="true">/</span>
                 <Link href="/#keywords" className="hover:text-[#14171A]">
-                  {page.lang === "id" ? "Layanan" : "Services"}
+                  {page.category === "demolition"
+                    ? page.lang === "id"
+                      ? "Jasa Bongkar"
+                      : "Demolition"
+                    : page.category === "villa-renovation"
+                      ? page.lang === "id"
+                        ? "Renovasi Vila"
+                        : "Villa Renovation"
+                      : page.category === "hotel-renovation"
+                        ? "Hotel Renovation"
+                        : page.lang === "id"
+                          ? "Komersial"
+                          : "Commercial"}
                 </Link>
                 <span aria-hidden="true">/</span>
                 <span className="text-[#14171A] font-medium">{page.keyword}</span>
@@ -224,7 +254,11 @@ export default async function KeywordServicePage({
             <div className="lg:col-span-6 relative overflow-hidden min-h-[400px] lg:min-h-[500px]">
               <Image
                 src={splitImage}
-                alt={page.keyword}
+                alt={
+                  page.lang === "id"
+                    ? `Proses teknis dan standar keselamatan ${page.keyword}`
+                    : `Technical execution and safety standards for ${page.keyword}`
+                }
                 fill
                 className="object-cover"
               />

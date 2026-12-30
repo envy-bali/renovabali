@@ -245,10 +245,52 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
       },
     ],
     baliSpecs: [
-      { label: "Jenis Bangunan", value: "Villa, Hotel, Resor, Ruko, Gudang" },
-      { label: "Sistem Kontrak", value: "Borongan Bersih atau Paket Bongkar + Bangun" },
-      { label: "Pelaporan", value: "Laporan Progres Mingguan (ID / EN)" },
-      { label: "Kepatuhan", value: "Koordinasi Banjar & Dinas Terkait" },
+      { label: "Jenis Bangunan", value: "Gedung Bertingkat, Pabrik, Gudang, Aset Developer" },
+      { label: "Area Layanan", value: "Seluruh Bali (berbasis kontrak proyek)" },
+      { label: "Dokumen Kerja", value: "Method Statement, HSE Plan & Berita Acara" },
+      { label: "Kepatuhan", value: "Koordinasi Banjar, Dinas & Pembuangan Resmi" },
+    ],
+    deepSections: [
+      {
+        title: "Pembeda: Skala Proyek & Rekayasa",
+        body: "Berbeda dengan pembongkaran rumah tinggal biasa, layanan Jasa Demolition Bali ditujukan untuk aset komersial, gudang, dan bangunan bertingkat yang membutuhkan perhitungan volume struktur, urutan pembongkaran (sequencing), serta manajemen armada dump truck berkapasitas besar.",
+      },
+      {
+        title: "Tahapan Kontrak & Penawaran",
+        body: "Proses dimulai dari survei volume eksisting, penyusunan Method Statement, penentuan batas tanggung jawab (inclusions/exclusions), hingga penandatanganan kontrak kerja dengan termin berbasis progres lapangan.",
+      },
+      {
+        title: "Penanganan Limbah & Material Besi",
+        body: "Besi tulangan, baja WF, dan perangkat MEP dipisahkan dari puing beton. Limbah non-B3 diangkut ke lokasi pembuangan berizin, sementara material berbahaya (jika ada) ditangani sesuai prosedur keselamatan.",
+      },
+    ],
+    costFactors: [
+      {
+        title: "Volume Struktur (m³ Beton)",
+        description: "Ketebalan pelat lantai, dimensi kolom/balok, dan jumlah lantai.",
+      },
+      {
+        title: "Kebutuhan Alat Berat",
+        description: "Excavator 20 ton, long-arm, atau hydraulic breaker untuk beton bertulang.",
+      },
+      {
+        title: "Kredit Nilai Salvage",
+        description: "Potensi pengurangan biaya dari besi tua, baja, atau aset MEP.",
+      },
+      {
+        title: "Jadwal & Jam Kerja",
+        description: "Pekerjaan malam hari atau pembatasan jam bising di kawasan wisata.",
+      },
+    ],
+    faq: [
+      {
+        q: "Apa bedanya Jasa Demolition Bali dengan Jasa Bongkar Bangunan biasa?",
+        a: "Jasa Demolition Bali difokuskan untuk proyek skala menengah hingga besar (hotel, gudang, gedung komersial) yang membutuhkan Method Statement tertulis, alat berat, dan manajemen K3 formal.",
+      },
+      {
+        q: "Bagaimana cara menghitung volume struktur sebelum penawaran?",
+        a: "Tim teknik kami melakukan pengukuran langsung di lokasi atau mengkaji gambar as-built untuk menghitung estimasi kubikasi beton, luas atap, dan ritase dump truck.",
+      },
     ],
     relatedSlugs: [
       "jasa-bongkar-bangunan-bali",
@@ -323,10 +365,52 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
       },
     ],
     baliSpecs: [
-      { label: "Lokasi Fokus", value: "Canggu, Seminyak, Umalas, Uluwatu, Ubud" },
-      { label: "Durasi Rata-rata", value: "7–21 Hari Kerja (tergantung luas)" },
-      { label: "Penanganan Kolam", value: "Bongkar total atau urug padat" },
+      { label: "Area Inti", value: "Canggu, Seminyak, Umalas, Uluwatu, Ubud" },
+      { label: "Durasi Rata-rata", value: "7–21 Hari Kerja (tergantung luas & akses)" },
+      { label: "Penanganan Kolam", value: "Pembobokan total atau urug padat berlapis" },
       { label: "Layanan Lanjutan", value: "Jasa Renovasi Villa Bali" },
+    ],
+    deepSections: [
+      {
+        title: "Metode Berdasarkan Struktur: Beton, Kayu & Baja",
+        body: "Vila beton bertulang dibongkar dari atas ke bawah menggunakan mini breaker agar getaran tidak merusak dinding tetangga. Struktur kayu jati/ulin dan atap sirap dilepas manual satu per satu agar tetap utuh, sedangkan rangka baja dipotong per segmen.",
+      },
+      {
+        title: "Penanganan Kolam Renang & Septic Tank",
+        body: "Kolam renang lama dapat dibobok total hingga dasar atau dilubangi bagian dasarnya untuk drainase sebelum diurug padat berlapis (compacted backfill). Septic tank eksisting dikuras terlebih dahulu sebelum dibongkar dan ditutup.",
+      },
+      {
+        title: "Perlindungan Properti Tetangga",
+        body: "Sebelum pekerjaan dimulai, kami mendokumentasikan kondisi dinding batas tetangga, memasang pagar pengaman (hoarding) serta jaring debu, dan menyiram area kerja secara berkala.",
+      },
+    ],
+    costFactors: [
+      {
+        title: "Lebar Akses Gang",
+        description: "Gang sempit (<3m) memerlukan bongkar manual dan truk engkel.",
+      },
+      {
+        title: "Ada Tidaknya Kolam Renang",
+        description: "Pembobokan dinding beton kolam dan pembuangan puingnya.",
+      },
+      {
+        title: "Penyelamatan Kayu & Batu",
+        description: "Pelepasan hati-hati untuk kayu ulin/jati membutuhkan waktu ekstra.",
+      },
+      {
+        title: "Kedalaman Pondasi Lama",
+        description: "Apakah hanya rata tanah atau termasuk cabut pondasi batu kali.",
+      },
+    ],
+    faq: [
+      {
+        q: "Apakah bisa bongkar vila di gang sempit yang tidak bisa dimasuki excavator besar?",
+        a: "Bisa. Kami menggunakan tim manual dengan jackhammer listrik, mini excavator 3 ton (jika muat), dan truk engkel sehingga tidak mengganggu akses vila sekitar.",
+      },
+      {
+        q: "Bagaimana nasib kayu jati, pintu ukir, atau batu alam yang masih bagus?",
+        a: "Semua material bernilai dilepas pada tahap awal (soft strip-out) dan ditumpuk rapi untuk Anda gunakan kembali atau dijual.",
+      },
     ],
     relatedSlugs: [
       "villa-demolition-bali",
@@ -402,9 +486,51 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
     ],
     baliSpecs: [
       { label: "Kapasitas", value: "Boutique Hotel hingga Resor 100+ Kamar" },
-      { label: "Zona Wisata", value: "Kuta, Nusa Dua, Jimbaran, Sanur, Seminyak" },
-      { label: "Keselamatan", value: "Sertifikasi K3 & Asuransi Proyek" },
+      { label: "Area Inti", value: "Kuta, Nusa Dua, Jimbaran, Sanur, Seminyak" },
+      { label: "Keselamatan", value: "Safety Officer, Hoarding & Pengendalian Debu" },
       { label: "Transisi", value: "Siap untuk Hotel Refurbishment / Rebuild" },
+    ],
+    deepSections: [
+      {
+        title: "Hotel Aktif vs. Hotel Tutup Total",
+        body: "Untuk hotel yang masih beroperasi sebagian, kami menerapkan isolasi zona (acoustic & dust barrier) serta pembatasan jam kerja bising. Untuk hotel yang tutup total, pembongkaran dilakukan secara menyeluruh dari lantai teratas ke bawah.",
+      },
+      {
+        title: "Decommissioning MEP, Basement & Pondasi",
+        body: "Sebelum struktur dibongkar, tim teknis memutus dan melepas unit chiller, boiler, lift, panel tegangan menengah, dan tangki bahan bakar. Pembongkaran basement dilengkapi perkuatan sementara (shoring) agar tanah sekitar tidak longsor.",
+      },
+      {
+        title: "Pengelolaan Aset & Limbah Hotel",
+        body: "Aset FF&E, sanitair, kabel tembaga, dan besi tulangan didata dan dipisahkan sebelum puing beton diangkut keluar kawasan wisata secara terjadwal.",
+      },
+    ],
+    costFactors: [
+      {
+        title: "Jumlah Lantai & Basement",
+        description: "Kompleksitas perancah, jaring pengaman, dan alat berat.",
+      },
+      {
+        title: "Kondisi Operasional",
+        description: "Bekerja di hotel aktif membutuhkan isolasi tambahan dan jam kerja terbatas.",
+      },
+      {
+        title: "Kompleksitas MEP",
+        description: "Pelepasan lift, chiller, genset, dan pipa utama.",
+      },
+      {
+        title: "Logistik Kawasan Wisata",
+        description: "Pengaturan ritase dump truck di luar jam padat lalu lintas.",
+      },
+    ],
+    faq: [
+      {
+        q: "Apakah pembongkaran bisa dilakukan hanya pada satu sayap hotel tanpa menutup seluruh resor?",
+        a: "Bisa. Kami memasang partisi kedap debu dan peredam bising serta mengatur jalur logistik terpisah agar tamu di area lain tetap nyaman.",
+      },
+      {
+        q: "Bagaimana prosedur penanganan lift, chiller, dan panel listrik hotel?",
+        a: "Semua sistem MEP diisolasi dan dilepas pada tahap decommissioning sebelum pembongkaran struktur beton dimulai.",
+      },
     ],
     relatedSlugs: [
       "hotel-demolition-bali",
@@ -479,10 +605,52 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
       },
     ],
     baliSpecs: [
-      { label: "Coverage", value: "Nusa Dua, Kuta, Seminyak, Uluwatu, Ubud" },
-      { label: "Reporting", value: "Weekly bilingual progress & photo reports" },
-      { label: "Compliance", value: "Indonesian K3 safety & local permit alignment" },
+      { label: "Core Areas", value: "Nusa Dua, Kuta, Seminyak, Uluwatu, Ubud" },
+      { label: "Reporting", value: "Weekly English progress & photo logs" },
+      { label: "Compliance", value: "Indonesian K3 safety & local Banjar alignment" },
       { label: "Next Step", value: "Hotel Refurbishment & Rebuild" },
+    ],
+    deepSections: [
+      {
+        title: "Selective vs. Complete Demolition",
+        body: "Selective demolition preserves load-bearing cores, foundations, or adjacent resort wings while stripping interiors and non-structural walls. Complete demolition clears the entire footprint down to sub-grade for ground-up redevelopment.",
+      },
+      {
+        title: "Phased Resort Teardown & Guest Protection",
+        body: "When neighboring wings remain open, we erect full-height dust-sealed hoardings, acoustic barriers, and dedicated haulage routes outside peak guest hours.",
+      },
+      {
+        title: "Asset Recovery & Certified Disposal",
+        body: "FF&E, copper cabling, structural steel, and kitchen equipment are inventoried and salvaged prior to concrete breaking and licensed debris hauling.",
+      },
+    ],
+    costFactors: [
+      {
+        title: "Building Height & Volume",
+        description: "Multi-storey scaffolding, catch-fans, and excavator reach.",
+      },
+      {
+        title: "Selective vs. Full Scope",
+        description: "Precision structural cuts require more manual labor than full teardown.",
+      },
+      {
+        title: "MEP Decommissioning",
+        description: "Safe removal of chillers, elevators, and fuel tanks.",
+      },
+      {
+        title: "Tourism-Zone Hauling",
+        description: "Off-peak dump truck scheduling in Nusa Dua, Kuta, or Seminyak.",
+      },
+    ],
+    faq: [
+      {
+        q: "Can you demolish one hotel wing while the rest of the resort stays open?",
+        a: "Yes. We isolate the work zone with dust-tight partitions, noise-window scheduling, and separate service access so active guest areas remain undisturbed.",
+      },
+      {
+        q: "What documentation is provided for resort owners and developers?",
+        a: "We provide a written Method Statement, HSE plan, weekly photo/progress reports in English, and waste disposal manifests.",
+      },
     ],
     relatedSlugs: [
       "hotel-demolition-contractor-bali",
@@ -557,10 +725,52 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
       },
     ],
     baliSpecs: [
-      { label: "Typical Scope", value: "2–6 Bedroom Private & Rental Villas" },
-      { label: "Key Areas", value: "Canggu, Pererenan, Seminyak, Uluwatu, Ubud" },
-      { label: "Warranty", value: "Structured defect liability & waterproofing guarantee" },
+      { label: "Typical Scope", value: "Partial & Targeted Villa Upgrades (2–6 BR)" },
+      { label: "Core Areas", value: "Canggu, Pererenan, Seminyak, Uluwatu, Ubud" },
+      { label: "Warranty", value: "Defect liability & waterproofing guarantee" },
       { label: "Management", value: "Dedicated site engineer & weekly owner updates" },
+    ],
+    deepSections: [
+      {
+        title: "Partial vs. Complete Renovation",
+        body: "Villa Renovation Bali focuses on targeted upgrades—fixing leaking roofs, resurfacing pools, replacing rotten timber, and upgrading bathrooms or kitchens—without stripping the entire building back to bare concrete.",
+      },
+      {
+        title: "Tropical Material & Waterproofing Standards",
+        body: "We use marine-grade hardware, kiln-dried teak/ironwood, and multi-coat elastomeric or cementitious waterproofing membranes tested against Bali's monsoon humidity.",
+      },
+      {
+        title: "Renovating Between Rental Bookings",
+        body: "For active rental villas, we compress noisy structural and wet-area works into scheduled low-season windows with strict dust containment.",
+      },
+    ],
+    costFactors: [
+      {
+        title: "Renovation Tier",
+        description: "Cosmetic refresh vs. structural/roofing & waterproofing remediation.",
+      },
+      {
+        title: "Material Selection",
+        description: "Natural stone, teak joinery, and imported sanitaryware.",
+      },
+      {
+        title: "MEP Condition",
+        description: "Whether existing electrical panels and plumbing risers can be retained.",
+      },
+      {
+        title: "Rental Schedule Constraints",
+        description: "Fast-track mobilization between guest bookings.",
+      },
+    ],
+    faq: [
+      {
+        q: "Should I renovate or do a complete teardown?",
+        a: "If the concrete frame and footings are sound, targeted renovation saves 30–50% of cost and time. If layouts are unusable or damp is severe, complete renovation or rebuild is better.",
+      },
+      {
+        q: "Do you provide a warranty on waterproofing and roof repairs?",
+        a: "Yes. All waterproofing and roofing works carry a written defect-liability warranty.",
+      },
     ],
     relatedSlugs: [
       "villa-complete-renovation-bali",
@@ -639,6 +849,48 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
       { label: "Execution", value: "Full closure or phased live-site renovation" },
       { label: "Standards", value: "Hospitality-grade MEP & fire compliance" },
       { label: "Related", value: "Hotel Refurbishment & Demolition" },
+    ],
+    deepSections: [
+      {
+        title: "Operating Hotel vs. Full Closure",
+        body: "For operating hotels, we isolate wings with acoustic/dust barriers and schedule noisy works between 09:00 and 17:00 so unaffected rooms stay bookable. Full closures allow faster parallel execution.",
+      },
+      {
+        title: "MEP Commissioning & Back-of-House",
+        body: "Beyond guestrooms, we upgrade chillers, hot-water heat pumps, commercial kitchens, grease traps, and fire-alarm loops—followed by full pressure and load commissioning.",
+      },
+      {
+        title: "Room-Count & Timeline Planning",
+        body: "Works are sequenced in batches of 8–12 rooms per cycle so your operations team can forecast inventory return accurately.",
+      },
+    ],
+    costFactors: [
+      {
+        title: "Room Count & Wet Areas",
+        description: "Bathroom strip-out and waterproofing drive per-room cost.",
+      },
+      {
+        title: "Live-Site Phasing",
+        description: "Extra hoarding, corridor protection, and off-peak logistics.",
+      },
+      {
+        title: "Central MEP Plant",
+        description: "Chiller, boiler, and main electrical panel upgrades.",
+      },
+      {
+        title: "High-Season Deadlines",
+        description: "Accelerated shift-work to hit reopening dates.",
+      },
+    ],
+    faq: [
+      {
+        q: "Can you renovate our hotel without closing the entire property?",
+        a: "Yes. We seal off one wing or floor at a time with dust-tight partitions and separate service access.",
+      },
+      {
+        q: "How is MEP commissioning handled before handover?",
+        a: "Every renovated room and back-of-house system undergoes pressure testing, flood testing, and electrical load checks before sign-off.",
+      },
     ],
     relatedSlugs: [
       "hotel-refurbishment-bali",
@@ -792,9 +1044,51 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
     ],
     baliSpecs: [
       { label: "Sectors", value: "F&B, Retail, Co-Working, Clinics, Offices" },
-      { label: "Locations", value: "Canggu, Seminyak, Denpasar, Sanur, Ubud" },
+      { label: "Core Areas", value: "Canggu, Seminyak, Denpasar, Sanur, Ubud" },
       { label: "Deliverable", value: "Turnkey shell-to-launch execution" },
       { label: "Related", value: "Commercial Building Demolition Bali" },
+    ],
+    deepSections: [
+      {
+        title: "Shell-and-Core Fit-Out by Sector",
+        body: "Restaurants require commercial grease traps, exhaust ducting, and high-capacity gas/power; clinics need medical-grade vinyl and partitioned HVAC; retail and offices need clean glazing and acoustic ceilings.",
+      },
+      {
+        title: "Change-of-Use & Structural Upgrades",
+        body: "Converting an old residence or warehouse into a commercial venue often requires slab reinforcement, wider fire exits, and three-phase PLN power upgrades.",
+      },
+      {
+        title: "Fast-Track Lease Turnaround",
+        body: "We coordinate demolition, MEP rough-in, and fit-out under one schedule to minimize rent-free fit-out downtime before your opening date.",
+      },
+    ],
+    costFactors: [
+      {
+        title: "Building Type & Use",
+        description: "F&B kitchens and clinics have higher MEP density than retail.",
+      },
+      {
+        title: "Power & HVAC Upgrades",
+        description: "Three-phase electrical panels and commercial ducted AC.",
+      },
+      {
+        title: "Facade & Glazing",
+        description: "Structural steel framing and tempered storefront glass.",
+      },
+      {
+        title: "Fire & Safety Compliance",
+        description: "Emergency lighting, exit signage, and fire-rated partitions.",
+      },
+    ],
+    faq: [
+      {
+        q: "Do you handle commercial kitchen grease traps and exhaust ducting?",
+        a: "Yes. Our MEP team installs code-compliant grease traps, stainless exhaust hoods, and make-up air ducting for Bali F&B venues.",
+      },
+      {
+        q: "Can you work from a bare shell-and-core lease unit?",
+        a: "Yes, we deliver complete shell-to-launch fit-outs including partitions, MEP, flooring, and storefront glazing.",
+      },
     ],
     relatedSlugs: [
       "commercial-building-demolition-bali",
@@ -874,6 +1168,48 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
       { label: "Safety", value: "Engineered shoring & vibration monitoring" },
       { label: "Integration", value: "Direct handoff to structural rebuild" },
     ],
+    deepSections: [
+      {
+        title: "Structural Assessment & Load-Path Sequence",
+        body: "Before any column or slab is cut, our engineers map load paths from roof to foundation. We establish a strict dismantling sequence so retained frames never experience unplanned tension or shear.",
+      },
+      {
+        title: "Temporary Shoring & Retained Structure Protection",
+        body: "Heavy-duty steel acrow props and needle beams are installed under adjacent spans prior to concrete sawing. Exposed rebar is cleaned and preserved for tie-in with new structural pours.",
+      },
+      {
+        title: "Reinforced Concrete vs. Steel Frames",
+        body: "Reinforced concrete slabs are sectioned using low-vibration diamond saw cutting and lifted out cleanly, while structural steel trusses are unbolted or torch-cut in balanced segments.",
+      },
+    ],
+    costFactors: [
+      {
+        title: "Concrete Thickness & Rebar Density",
+        description: "Heavy slabs and transfer beams require diamond wire or blade cutting.",
+      },
+      {
+        title: "Temporary Shoring Volume",
+        description: "Number of steel props and needle beams needed to support retained spans.",
+      },
+      {
+        title: "Vibration & Noise Limits",
+        description: "Low-vibration sawing costs more than percussive breaking.",
+      },
+      {
+        title: "Debris Rigging & Hoisting",
+        description: "Removing cut concrete blocks from upper floors safely.",
+      },
+    ],
+    faq: [
+      {
+        q: "How do you prevent vibration damage to the parts of the building we are keeping?",
+        a: "We use diamond concrete sawing to separate the demolished section from the retained structure before any hydraulic breaking begins.",
+      },
+      {
+        q: "Do you handle structural shoring as part of the demolition contract?",
+        a: "Yes. Temporary steel propping and load-path verification are included in our structural demolition scope.",
+      },
+    ],
     relatedSlugs: [
       "jasa-demolition-bali",
       "building-demolition-services-bali",
@@ -947,10 +1283,52 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
       },
     ],
     baliSpecs: [
-      { label: "Hotspots", value: "Canggu, Berawa, Seminyak, Uluwatu, Ubud" },
-      { label: "Timeline", value: "1–3 Weeks depending on plot size" },
+      { label: "Core Areas", value: "Canggu, Berawa, Seminyak, Uluwatu, Ubud" },
+      { label: "Timeline", value: "1–3 Weeks depending on plot size & access" },
       { label: "Dust Control", value: "Shade-netting & scheduled water misting" },
       { label: "Next Step", value: "Villa Complete Renovation Bali" },
+    ],
+    deepSections: [
+      {
+        title: "Foreign Owner Responsibilities & Permits",
+        body: "We guide overseas villa owners through local Banjar notifications, PLN/PDAM utility disconnection, and neighbor boundary documentation so you don't have to manage site politics remotely.",
+      },
+      {
+        title: "Neighbor Condition Documentation",
+        body: "Prior to mobilization, we photograph and log the existing condition of shared boundary walls and neighboring villa structures to protect you from pre-existing defect claims.",
+      },
+      {
+        title: "Timber Salvage & Waste Management",
+        body: "Valuable teak, ironwood (ulin), and carved limestone are carefully stripped and stacked for reuse. All concrete rubble is hauled out of narrow lanes using compact dump trucks.",
+      },
+    ],
+    costFactors: [
+      {
+        title: "Lane Width & Truck Access",
+        description: "Narrow 2.5m gangways require manual carry-out and small trucks.",
+      },
+      {
+        title: "Pool & Septic Removal",
+        description: "Breaking out concrete pool shells vs. engineered backfilling.",
+      },
+      {
+        title: "Material Salvage Scope",
+        description: "Careful roof and timber dismantling takes longer than bulk teardown.",
+      },
+      {
+        title: "Foundation Depth",
+        description: "Surface clearing vs. full footing extraction.",
+      },
+    ],
+    faq: [
+      {
+        q: "Can I manage a villa demolition in Bali while living overseas?",
+        a: "Yes. We handle local Banjar coordination, utility shutoffs, and send weekly photo/video progress reports in English.",
+      },
+      {
+        q: "Are debris hauling and disposal fees included in the quote?",
+        a: "Yes, our lump-sum quotes include labor, equipment, dust netting, and full off-site debris disposal.",
+      },
     ],
     relatedSlugs: [
       "bongkar-villa-bali",
@@ -1029,6 +1407,48 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
       { label: "Documentation", value: "Method Statement, HSE Plan, Weekly Reports" },
       { label: "Compliance", value: "Full K3 & local Banjar coordination" },
       { label: "Follow-on", value: "Hotel Refurbishment & New Construction" },
+    ],
+    deepSections: [
+      {
+        title: "Tender, Procurement & Fixed-Scope Contracting",
+        body: "For institutional owners and hospitality developers, we provide itemized Bills of Quantities (BOQ), clear inclusions/exclusions, and milestone-based payment schedules aligned with your project governance.",
+      },
+      {
+        title: "HSE Plan & Site Governance",
+        body: "Every commercial hotel teardown is governed by a formal HSE Plan—covering PPE enforcement, perimeter catch-fans, daily toolbox talks, and incident-free site logs.",
+      },
+      {
+        title: "Heavy Fleet & Scrap Accounting",
+        body: "We deploy 20-ton excavators, hydraulic breakers, and high-capacity haulage, with transparent accounting for salvaged structural steel, copper, and plant equipment.",
+      },
+    ],
+    costFactors: [
+      {
+        title: "Structural Volume & Height",
+        description: "Multi-storey concrete frames and basement retaining walls.",
+      },
+      {
+        title: "HSE & Perimeter Hoarding",
+        description: "Full-height hoarding, catch-fans, and dedicated safety officers.",
+      },
+      {
+        title: "Salvage Credit",
+        description: "Offsetting teardown costs with recovered steel and MEP assets.",
+      },
+      {
+        title: "Sub-Grade Extraction",
+        description: "Removing old pile caps and footings for new piling layout.",
+      },
+    ],
+    faq: [
+      {
+        q: "Do you provide formal Method Statements and HSE Plans for tender?",
+        a: "Yes. We submit a complete Method Statement, HSE Plan, and schedule during the pre-construction phase.",
+      },
+      {
+        q: "How is salvaged steel and equipment handled?",
+        a: "All recoverable steel, copper, and plant items are inventoried transparently and either retained by the owner or credited against the demolition cost.",
+      },
     ],
     relatedSlugs: [
       "hotel-demolition-bali",
@@ -1182,9 +1602,51 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
     ],
     baliSpecs: [
       { label: "Ideal For", value: "10+ year old villas & investment repositioning" },
-      { label: "Timeline", value: "3–6 Months depending on scope" },
+      { label: "Timeline", value: "3–6 Months depending on scope & area" },
       { label: "Reporting", value: "Weekly photo, video & budget tracking" },
       { label: "Related", value: "Villa Demolition Bali & Villa Renovation Bali" },
+    ],
+    deepSections: [
+      {
+        title: "Inclusions & Exclusions (Turnkey Clarity)",
+        body: "Our complete renovation BOQ clearly separates civil works, MEP, waterproofing, pool rebuild, and fixed joinery (inclusions) from loose furniture, art, and kitchen appliances (exclusions unless requested).",
+      },
+      {
+        title: "Layout Reconfiguration & Structural Impact",
+        body: "Removing walls to create open-plan living or adding upper-floor bedrooms requires steel beam reinforcement and slab cutting—all engineered before strip-out begins.",
+      },
+      {
+        title: "Procurement & Milestone Governance",
+        body: "Long-lead items (custom glazing, natural stone, sanitaryware) are ordered early against a fixed critical-path schedule to prevent site delays.",
+      },
+    ],
+    costFactors: [
+      {
+        title: "Structural Modifications",
+        description: "New steel beams, slab openings, and foundation underpinning.",
+      },
+      {
+        title: "Full MEP Replacement",
+        description: "New three-phase wiring, concealed AC, and pressurized plumbing.",
+      },
+      {
+        title: "Pool & Landscape Rebuild",
+        description: "Re-tiling, new filtration, and timber decking.",
+      },
+      {
+        title: "Custom Joinery & Stone",
+        description: "Bespoke kitchens, wardrobes, and natural Bali stone finishes.",
+      },
+    ],
+    faq: [
+      {
+        q: "How is Villa Complete Renovation different from standard Villa Renovation?",
+        a: "Complete Renovation strips the villa back to its structural core—replacing all MEP, waterproofing, roofing, and finishes—to deliver a brand-new asset without full demolition.",
+      },
+      {
+        q: "How are payments structured?",
+        a: "Payments are tied to verified construction milestones (mobilization, strip-out, MEP rough-in, finishes, handover) with transparent BOQ tracking.",
+      },
     ],
     relatedSlugs: [
       "villa-renovation-bali",
@@ -1263,6 +1725,48 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
       { label: "Phasing", value: "Floor-by-floor or full-property turnaround" },
       { label: "Quality", value: "Hospitality-grade materials & flood-test logs" },
       { label: "Related", value: "Hotel Renovation Bali & Hotel Demolition" },
+    ],
+    deepSections: [
+      {
+        title: "Refurbishment vs. Structural Renovation",
+        body: "Hotel Refurbishment focuses on repeatable interior upgrades—guestroom FF&E, custom millwork, bathroom tiling, lighting, and lobby finishes—without altering the building's structural frame.",
+      },
+      {
+        title: "Mock-Up Room & Acceptance Criteria",
+        body: "We build and sign off one prototype room first to lock in joinery tolerances, lighting warmth, and stone finishes before scaling across all floors.",
+      },
+      {
+        title: "Turnaround Per Room & Quality Control",
+        body: "Standard guestroom refurbishment runs 14–21 days per batch, backed by 24-hour bathroom flood-test logs and room-by-room snagging checklists.",
+      },
+    ],
+    costFactors: [
+      {
+        title: "Room Type & Tier",
+        description: "Standard rooms vs. suites with custom terrazzo or teak millwork.",
+      },
+      {
+        title: "FF&E & Joinery Scope",
+        description: "Built-in headboards, wardrobes, vanities, and acoustic doors.",
+      },
+      {
+        title: "Bathroom Wet-Area Rebuild",
+        description: "Full tile strip-out, screed, and waterproofing vs. overlay.",
+      },
+      {
+        title: "Batch Size",
+        description: "Economies of scale when refurbishing 20+ rooms in parallel.",
+      },
+    ],
+    faq: [
+      {
+        q: "Why do you build a mock-up room before starting all rooms?",
+        a: "A mock-up room lets hotel management verify material quality, lighting, and ergonomics early, preventing costly rework across 20–100+ rooms.",
+      },
+      {
+        q: "What is the typical turnaround time per room?",
+        a: "Typically 2–3 weeks per room batch depending on bathroom waterproofing and custom joinery lead times.",
+      },
     ],
     relatedSlugs: [
       "hotel-renovation-bali",

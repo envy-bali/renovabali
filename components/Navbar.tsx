@@ -44,6 +44,7 @@ const NAV_DROPDOWN = [
       { label: "Villa Total", href: "/villa-complete-renovation-bali" },
       { label: "Hotel", href: "/hotel-renovation-bali" },
       { label: "Refurbishment", href: "/hotel-refurbishment-bali" },
+      { label: "Komersial", href: "/commercial-building-renovation-bali" },
     ],
   },
 ];
