@@ -189,6 +189,8 @@ export default async function KeywordServicePage({
               }
               fill
               priority
+              sizes="100vw"
+              quality={80}
               className="object-cover object-bottom"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#FAF9F6]/95 via-[#FAF9F6]/65 to-transparent" />
@@ -283,6 +285,7 @@ export default async function KeywordServicePage({
                     : `Technical execution and safety standards for ${page.keyword}`
                 }
                 fill
+                sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent" />

@@ -69,7 +69,7 @@ export function VideoGrid({ lang = "id" }: { lang?: "id" | "en" }) {
               poster={vid.poster}
               controls
               playsInline
-              preload="metadata"
+              preload="none"
               onPlay={() => handlePlay(idx)}
               className="w-full h-full object-cover"
             />
