@@ -5,35 +5,44 @@ import { useRef } from "react";
 const VIDEOS = [
   {
     title: "Bongkar Villa Akses Gang Sempit",
+    titleEn: "Narrow-Lane Villa Deconstruction",
     location: "Canggu, Badung",
     src: "/images/video-bongkar-villa-canggu.mp4",
     poster: "/images/proyek-bongkar-renovasi-villa-canggu.webp",
     note: "Mini breaker & truk engkel tanpa mengganggu vila sekitar.",
+    noteEn: "Mini breaker & compact dump truck without disturbing neighboring villas.",
   },
   {
     title: "Strip-Out & Refurbishment Hotel",
+    titleEn: "Hotel Wing Strip-Out & Refurbishment",
     location: "Nusa Dua, Bali",
     src: "/images/video-refurbishment-hotel-nusa-dua.mp4",
     poster: "/images/proyek-refurbishment-hotel-nusa-dua.webp",
     note: "Isolasi debu & akustik selama renovasi kamar bertahap.",
+    noteEn: "Dust and acoustic isolation during phased guestroom renovation.",
   },
   {
     title: "Pembersihan Beton 3 Lantai",
+    titleEn: "3-Storey Concrete Structure Clearance",
     location: "Sunset Road, Kuta",
     src: "/images/video-pembersihan-beton-kuta.mp4",
     poster: "/images/proyek-pembersihan-gedung-komersial-kuta.webp",
     note: "Top-down demolition & pemilahan besi beton siap angkut.",
+    noteEn: "Top-down demolition & rebar separation ready for haul-away.",
   },
   {
     title: "Waterproofing & Renovasi Kolam",
+    titleEn: "Pool Waterproofing & Stone Renovation",
     location: "Ubud, Gianyar",
     src: "/images/video-waterproofing-kolam-ubud.mp4",
     poster: "/images/jasa-renovasi-villa-bali.webp",
     note: "Perbaikan kebocoran struktur dan pemasangan batu alam.",
+    noteEn: "Structural leak remediation and natural Bali stone installation.",
   },
 ];
 
-export function VideoGrid() {
+export function VideoGrid({ lang = "id" }: { lang?: "id" | "en" }) {
+  const isEn = lang === "en";
   const videoRefs = useRef<(HTMLVideoElement | null)[]>([]);
 
   function handlePlay(activeIndex: number) {
@@ -70,10 +79,10 @@ export function VideoGrid() {
               {vid.location}
             </p>
             <h3 className="mt-1.5 font-serif text-lg text-[#14171A]">
-              {vid.title}
+              {isEn ? vid.titleEn : vid.title}
             </h3>
             <p className="mt-2 text-xs text-neutral-600 leading-relaxed">
-              {vid.note}
+              {isEn ? vid.noteEn : vid.note}
             </p>
           </div>
         </div>

@@ -135,7 +135,7 @@ export default function ProjectsPage() {
           <h2 className="font-serif text-3xl text-[#14171A] mb-8">
             On-Site Progress Videos
           </h2>
-          <VideoGrid />
+          <VideoGrid lang="en" />
         </section>
       </main>
 

@@ -182,7 +182,7 @@ export function Footer() {
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-neutral-500">
           <p>© 2026 RenovaBali. All rights reserved.</p>
           <div className="flex items-center gap-6">
-            <span>K3 Certified Operations</span>
+            <span>{isEn ? "K3 Safety Standards" : "Standar K3 Proyek"}</span>
             <span>•</span>
             <span>Bali, Indonesia</span>
           </div>
