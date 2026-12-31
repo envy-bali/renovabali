@@ -763,7 +763,7 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
     faq: [
       {
         q: "Should I renovate or do a complete teardown?",
-        a: "If the concrete frame and footings are sound, targeted renovation saves 30–50% of cost and time. If layouts are unusable or damp is severe, complete renovation or rebuild is better.",
+        a: "If the concrete frame and footings are sound, targeted renovation can significantly reduce cost and duration compared to a full teardown. If layouts are unusable or damp is severe, complete renovation or rebuild is better.",
       },
       {
         q: "Do you provide a warranty on waterproofing and roof repairs?",
@@ -1732,7 +1732,7 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
       },
       {
         title: "Turnaround Per Room & Quality Control",
-        body: "Standard guestroom refurbishment runs 14–21 days per batch, backed by 24-hour bathroom flood-test logs and room-by-room snagging checklists.",
+        body: "Standard guestroom refurbishment typically runs 14–21 days per batch (6–10 rooms per floor batch, covering strip-out, waterproofing, tiling, and snagging—excluding custom joinery procurement lead times), backed by 24-hour bathroom flood-test logs.",
       },
     ],
     costFactors: [

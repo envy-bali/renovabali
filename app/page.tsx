@@ -188,7 +188,7 @@ export default function HomePage() {
               </div>
               <div className="mt-8 pt-6 border-t border-neutral-200 flex items-center justify-between">
                 <span className="text-xs font-medium text-neutral-500">
-                  Berbasis di Badung • Melayani Seluruh Bali
+                  Berbasis di Denpasar • Area Utama: Badung, Denpasar, Gianyar &amp; Tabanan (Seluruh Bali sesuai skala proyek)
                 </span>
                 <Link
                   href="/jasa-bongkar-bangunan-bali"
