@@ -55,7 +55,7 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
     metaTitle: "Jasa Bongkar Bangunan Bali — Terjadwal, Aman & Bersih",
     metaDescription:
       "Kontraktor jasa bongkar bangunan di Bali untuk vila, hotel, ruko, dan gedung komersial. Manajemen puing tuntas, izin lingkungan, dan siap bangun ulang.",
-    eyebrow: "KONTRAKTOR PEMBONGKARAN BERLISENSI",
+    eyebrow: "KONTRAKTOR PEMBONGKARAN TERKENDALI",
     heroTitle: "Jasa Bongkar Bangunan",
     heroHighlight: "Bali.",
     heroSubtitle:
