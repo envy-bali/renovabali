@@ -592,7 +592,7 @@ export const KEYWORD_PAGES: KeywordPageData[] = [
       },
       {
         step: "03",
-        title: "Pembongkaran Terkendali",
+        title: "Controlled Demolition",
         detail:
           "Top-down structural dismantling with hydraulic breakers and shoring.",
       },
