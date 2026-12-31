@@ -26,8 +26,8 @@ const STATS = [
   },
   {
     num: "100+",
-    label: "Tim & Operator K3",
-    desc: "Tenaga sipil, operator alat berat, dan pengawas keselamatan bersertifikat.",
+    label: "Tim & Operator Lapangan",
+    desc: "Tenaga sipil, operator alat berat, dan pengawas keselamatan K3 proyek.",
     dark: false,
   },
 ];
@@ -226,7 +226,7 @@ export default function HomePage() {
               </div>
               <div className="mt-8 pt-6 border-t border-neutral-200 flex items-center justify-between">
                 <span className="text-xs font-medium text-neutral-500">
-                  K3 Certified • Laporan Mingguan ID / EN
+                  Standar K3 Proyek • Laporan Mingguan ID / EN
                 </span>
                 <Link
                   href="/villa-complete-renovation-bali"
