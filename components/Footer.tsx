@@ -4,6 +4,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const EN_SLUGS = new Set([
+  "/about",
+  "/projects",
   "/hotel-demolition-bali",
   "/villa-renovation-bali",
   "/hotel-renovation-bali",
@@ -66,29 +68,46 @@ export function Footer() {
 
           <div className="lg:col-span-2">
             <h3 className="text-[10px] font-bold tracking-[0.18em] text-neutral-400 uppercase mb-4">
-              {isEn ? "SITE CLEARING (ID)" : "JASA BONGKAR (ID)"}
+              {isEn ? "COMPANY" : "JASA BONGKAR (ID)"}
             </h3>
             <ul className="space-y-2.5 text-xs text-neutral-700">
-              <li>
-                <Link href="/jasa-bongkar-bangunan-bali" className="hover:text-[#D98A2B]">
-                  Jasa Bongkar Bangunan Bali
-                </Link>
-              </li>
-              <li>
-                <Link href="/jasa-demolition-bali" className="hover:text-[#D98A2B]">
-                  Jasa Demolition Bali
-                </Link>
-              </li>
-              <li>
-                <Link href="/bongkar-villa-bali" className="hover:text-[#D98A2B]">
-                  Bongkar Villa Bali
-                </Link>
-              </li>
-              <li>
-                <Link href="/bongkar-hotel-bali" className="hover:text-[#D98A2B]">
-                  Bongkar Hotel Bali
-                </Link>
-              </li>
+              {isEn ? (
+                <>
+                  <li>
+                    <Link href="/about" className="hover:text-[#D98A2B]">
+                      About Us
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/projects" className="hover:text-[#D98A2B]">
+                      Projects &amp; Case Studies
+                    </Link>
+                  </li>
+                </>
+              ) : (
+                <>
+                  <li>
+                    <Link href="/jasa-bongkar-bangunan-bali" className="hover:text-[#D98A2B]">
+                      Jasa Bongkar Bangunan Bali
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/jasa-demolition-bali" className="hover:text-[#D98A2B]">
+                      Jasa Demolition Bali
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/bongkar-villa-bali" className="hover:text-[#D98A2B]">
+                      Bongkar Villa Bali
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/bongkar-hotel-bali" className="hover:text-[#D98A2B]">
+                      Bongkar Hotel Bali
+                    </Link>
+                  </li>
+                </>
+              )}
             </ul>
           </div>
 

@@ -5,14 +5,14 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const EN_SLUGS = new Set([
+  "/about",
+  "/projects",
   "/hotel-demolition-bali",
   "/villa-renovation-bali",
   "/hotel-renovation-bali",
   "/commercial-building-renovation-bali",
   "/structural-demolition-bali",
   "/villa-demolition-bali",
-  "/hotel-demolition-contractor-bali",
-  "/building-demolition-services-bali",
   "/villa-complete-renovation-bali",
   "/hotel-refurbishment-bali",
   "/commercial-building-demolition-bali",
@@ -99,10 +99,10 @@ export function Navbar() {
           <Link href="/" className="hover:text-[#14171A] transition-colors">
             {isEn ? "Home" : "Beranda"}
           </Link>
-          <Link href="/tentang" className="hover:text-[#14171A] transition-colors">
+          <Link href={isEn ? "/about" : "/tentang"} className="hover:text-[#14171A] transition-colors">
             {isEn ? "About" : "Tentang"}
           </Link>
-          <Link href="/proyek" className="hover:text-[#14171A] transition-colors">
+          <Link href={isEn ? "/projects" : "/proyek"} className="hover:text-[#14171A] transition-colors">
             {isEn ? "Projects" : "Proyek"}
           </Link>
 
@@ -128,16 +128,20 @@ export function Navbar() {
             </button>
 
             <div className="hidden group-hover:block group-focus-within:block absolute left-1/2 -translate-x-1/2 top-full pt-2 w-[460px]">
-              <div className="bg-white border border-neutral-200 rounded-lg shadow-lg p-6 grid grid-cols-3 gap-6">
-                {NAV_DROPDOWN.map((col) => (
+              <div
+                className={`bg-white border border-neutral-200 rounded-lg shadow-lg p-6 grid gap-6 ${
+                  isEn ? "grid-cols-2" : "grid-cols-3"
+                }`}
+              >
+                {NAV_DROPDOWN.filter(
+                  (col) => !isEn || col.heading !== "Jasa Bongkar"
+                ).map((col) => (
                   <div key={col.heading}>
                     <p className="text-[10px] font-bold tracking-[0.16em] uppercase text-neutral-400 mb-3">
                       {isEn
-                        ? col.heading === "Jasa Bongkar"
-                          ? "Site Clearing (ID)"
-                          : col.heading === "Renovasi"
-                            ? "Renovation"
-                            : "Deconstruction"
+                        ? col.heading === "Renovasi"
+                          ? "Renovation"
+                          : "Deconstruction"
                         : col.heading}
                     </p>
                     <ul className="space-y-2">
@@ -147,7 +151,11 @@ export function Navbar() {
                             href={item.href}
                             className="block text-xs font-medium text-neutral-700 hover:text-[#B87333] transition-colors"
                           >
-                            {item.label}
+                            {isEn && item.label === "Villa Total"
+                              ? "Complete Villa"
+                              : isEn && item.label === "Komersial"
+                                ? "Commercial"
+                                : item.label}
                           </Link>
                         </li>
                       ))}
@@ -247,10 +255,10 @@ export function Navbar() {
             <Link href="/" onClick={() => setMobileOpen(false)}>
               Beranda
             </Link>
-            <Link href="/tentang" onClick={() => setMobileOpen(false)}>
+            <Link href={isEn ? "/about" : "/tentang"} onClick={() => setMobileOpen(false)}>
               {isEn ? "About" : "Tentang"}
             </Link>
-            <Link href="/proyek" onClick={() => setMobileOpen(false)}>
+            <Link href={isEn ? "/projects" : "/proyek"} onClick={() => setMobileOpen(false)}>
               {isEn ? "Projects" : "Proyek"}
             </Link>
             <Link href="/#videos" onClick={() => setMobileOpen(false)}>
