@@ -103,6 +103,11 @@ export function WhatsAppForm({ lang = "id" }: { lang?: "id" | "en" }) {
         <span>{isEn ? "Send via WhatsApp" : "Konsultasi via WhatsApp"}</span>
         <span aria-hidden="true">→</span>
       </button>
+      <p className="text-[11px] text-neutral-400 leading-relaxed">
+        {isEn
+          ? "After sending, our technical team responds within 2 business hours to schedule an on-site survey and itemized BOQ."
+          : "Setelah mengirim, tim teknik kami merespons < 2 jam kerja untuk menjadwalkan survei lokasi & penyusunan RAB tertulis."}
+      </p>
     </form>
   );
 }

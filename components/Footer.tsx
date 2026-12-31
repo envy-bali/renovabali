@@ -1,6 +1,23 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
+
+const EN_SLUGS = new Set([
+  "/hotel-demolition-bali",
+  "/villa-renovation-bali",
+  "/hotel-renovation-bali",
+  "/commercial-building-renovation-bali",
+  "/structural-demolition-bali",
+  "/villa-demolition-bali",
+  "/villa-complete-renovation-bali",
+  "/hotel-refurbishment-bali",
+  "/commercial-building-demolition-bali",
+]);
 
 export function Footer() {
+  const pathname = usePathname();
+  const isEn = EN_SLUGS.has(pathname);
   return (
     <footer className="bg-white border-t border-neutral-200 text-[#14171A]">
       <div className="w-full px-5 sm:px-8 py-16">
@@ -36,19 +53,20 @@ export function Footer() {
                   Renova<span className="text-[#B87333]">Bali</span>
                 </span>
                 <span className="block text-[8px] font-medium tracking-[0.2em] text-neutral-500 mt-1">
-                  JASA BONGKAR &amp; RENOVASI
+                  {isEn ? "DECONSTRUCTION & RENOVATION" : "JASA BONGKAR & RENOVASI"}
                 </span>
               </div>
             </Link>
             <p className="mt-5 text-xs text-neutral-500 leading-relaxed max-w-xs">
-              Licensed demolition and structural transformation contractor serving
-              villa, hotel, and commercial property owners across Bali.
+              {isEn
+                ? "Deconstruction, site clearing, and structural renovation contractor serving villa, hotel, and commercial property owners across Bali."
+                : "Kontraktor jasa bongkar bangunan, pembersihan lahan, dan renovasi vila, hotel, serta bangunan komersial di Bali."}
             </p>
           </div>
 
           <div className="lg:col-span-2">
             <h3 className="text-[10px] font-bold tracking-[0.18em] text-neutral-400 uppercase mb-4">
-              JASA BONGKAR (ID)
+              {isEn ? "SITE CLEARING (ID)" : "JASA BONGKAR (ID)"}
             </h3>
             <ul className="space-y-2.5 text-xs text-neutral-700">
               <li>
@@ -104,7 +122,7 @@ export function Footer() {
 
           <div className="lg:col-span-2">
             <h3 className="text-[10px] font-bold tracking-[0.18em] text-neutral-400 uppercase mb-4">
-              RENOVATION
+              {isEn ? "RENOVATION" : "RENOVASI"}
             </h3>
             <ul className="space-y-2.5 text-xs text-neutral-700">
               <li>

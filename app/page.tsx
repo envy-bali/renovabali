@@ -112,7 +112,7 @@ export default function HomePage() {
                   BALI • JASA BONGKAR &amp; TRANSFORMASI
                 </p>
                 <h1 className="font-serif text-4xl sm:text-6xl font-normal tracking-tight leading-[1.08] text-[#14171A]">
-                  Jasa Bongkar &amp; Renovasi Villa, Hotel di Bali
+                  Jasa Bongkar Bangunan dan Renovasi Villa, Hotel di Bali
                   <span className="text-[#B87333]">.</span>
                 </h1>
                 <p className="mt-5 text-sm sm:text-base text-neutral-700 leading-relaxed max-w-lg">
