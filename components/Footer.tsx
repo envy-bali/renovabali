@@ -172,7 +172,7 @@ export function Footer() {
               CONTACT
             </h3>
             <ul className="space-y-2.5 text-xs text-neutral-700">
-              <li>heru.mul75@gmail.com</li>
+              <li>verzandydanish@gmail.com</li>
               <li>+62 811-2544-8833</li>
               <li>Jalan Glogor Carik Gg Tanjung No 58, Denpasar, Bali, Indonesia</li>
             </ul>
