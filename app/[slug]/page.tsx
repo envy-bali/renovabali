@@ -189,6 +189,7 @@ export default async function KeywordServicePage({
               }
               fill
               priority
+              unoptimized
               fetchPriority="high"
               sizes="100vw"
               quality={65}

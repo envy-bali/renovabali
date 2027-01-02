@@ -103,6 +103,7 @@ export default function HomePage() {
               alt="Proses pembongkaran bangunan dengan excavator dan pengaman proyek di Bali"
               fill
               priority
+              unoptimized
               fetchPriority="high"
               sizes="100vw"
               quality={65}
