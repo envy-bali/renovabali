@@ -83,7 +83,7 @@ export default function HomePage() {
       addressCountry: "ID",
     },
     telephone: "+6281125448833",
-    email: "verzandydanish@gmail.com",
+    email: "heru.mul75@gmail.com",
   };
 
   return (
