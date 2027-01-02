@@ -103,8 +103,9 @@ export default function HomePage() {
               alt="Proses pembongkaran bangunan dengan excavator dan pengaman proyek di Bali"
               fill
               priority
+              fetchPriority="high"
               sizes="100vw"
-              quality={80}
+              quality={65}
               className="object-cover object-bottom"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#FAF9F6]/95 via-[#FAF9F6]/65 to-transparent" />
