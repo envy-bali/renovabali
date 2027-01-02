@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
@@ -25,39 +26,14 @@ export function Footer() {
       <div className="w-full px-5 sm:px-8 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-14 border-b border-neutral-200">
           <div className="lg:col-span-4">
-            <Link href="/" className="inline-flex items-center gap-3">
-              <svg
-                width="28"
-                height="28"
-                viewBox="0 0 32 32"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-                aria-hidden="true"
-              >
-                <rect width="32" height="32" rx="6" fill="#14171A" />
-                <path
-                  d="M8 23V13L16 7L24 13V23"
-                  stroke="#D98A2B"
-                  strokeWidth="2.2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-                <path
-                  d="M13 23V16H19V23"
-                  stroke="#FFFFFF"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
-              <div className="leading-none">
-                <span className="block font-serif text-base font-semibold tracking-tight text-[#14171A]">
-                  Renova<span className="text-[#B87333]">Bali</span>
-                </span>
-                <span className="block text-[8px] font-medium tracking-[0.2em] text-neutral-500 mt-1">
-                  {isEn ? "DECONSTRUCTION & RENOVATION" : "JASA BONGKAR & RENOVASI"}
-                </span>
-              </div>
+            <Link href="/" className="inline-flex items-center">
+              <Image
+                src="/images/logo-renovabali.webp"
+                alt="RenovaBali.com — Jasa Bongkar Bangunan"
+                width={160}
+                height={56}
+                className="h-14 w-auto object-contain"
+              />
             </Link>
             <p className="mt-5 text-xs text-neutral-500 leading-relaxed max-w-xs">
               {isEn

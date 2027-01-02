@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
@@ -60,35 +61,16 @@ export function Navbar() {
         <Link
           href="/"
           onClick={() => setMobileOpen(false)}
-          className="flex items-center gap-2.5 shrink-0"
+          className="flex items-center shrink-0"
         >
-          <svg
-            width="28"
-            height="28"
-            viewBox="0 0 32 32"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-            aria-hidden="true"
-          >
-            <rect width="32" height="32" rx="6" fill="#14171A" />
-            <path
-              d="M8 23V13L16 7L24 13V23"
-              stroke="#D98A2B"
-              strokeWidth="2.2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-            <path
-              d="M13 23V16H19V23"
-              stroke="#FFFFFF"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-          </svg>
-          <span className="font-serif text-lg font-semibold tracking-tight text-[#14171A]">
-            Renova<span className="text-[#B87333]">Bali</span>
-          </span>
+          <Image
+            src="/images/logo-renovabali.webp"
+            alt="RenovaBali.com — Jasa Bongkar Bangunan"
+            width={150}
+            height={52}
+            priority
+            className="h-12 w-auto object-contain"
+          />
         </Link>
 
         {/* Desktop Nav */}
